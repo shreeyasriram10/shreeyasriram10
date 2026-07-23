@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:6C63FF,100:00C9FF&text=Shreeya%20S&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20•%20AI%20Enthusiast%20•%20Open%20Source%20Contributor&descAlignY=58"/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=28&duration=3500&pause=900&color=6C63FF&center=true&vCenter=true&width=900&lines=Welcome+to+my+GitHub!;Building+Impactful+Software;Full+Stack+Developer;Artificial+Intelligence+Enthusiast;Cybersecurity+Learner;Always+Learning+🚀"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=28&duration=3500&pause=900&color=6C63FF&center=true&vCenter=true&width=900&lines=Welcome+to+my+GitHub!;Building+Impactful+Software;Full+Stack+Developer;Artificial+Intelligence+Enthusiast;🚀"/>
 
 <p>
 <a href="https://github.com/shreeyasriram10">
