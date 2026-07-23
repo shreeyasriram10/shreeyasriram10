@@ -330,7 +330,6 @@ Mental wellness companion app offering mood tracking, guided check-ins, and supp
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=shreeyasriram10&show_icons=true&count_private=true&hide=stars,commits&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F0FF&icon_color=B692F6&text_color=c9d1d9&hide_title=true" title="Repository Statistics" />
 
 </div>
 
