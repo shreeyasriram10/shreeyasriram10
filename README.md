@@ -1,78 +1,144 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=330&color=gradient&customColorList=6,11,20,24,30&text=Shreeya%20Sriram&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%20Researcher%20•%20Full%20Stack%20Developer%20•%20Open%20Source%20Contributor&descAlignY=56&descSize=22"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:6C63FF,100:00C9FF&text=Shreeya%20S&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20•%20AI%20Enthusiast%20•%20Open%20Source%20Contributor&descAlignY=58"/>
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=27&duration=2500&pause=1000&center=true&vCenter=true&width=900&color=00F7FF&lines=👋+Welcome+to+my+GitHub!;AI+Research+Intern+@+SRM;Full+Stack+Developer;Building+AI+Products+that+Matter;Always+Learning+🚀" />
-</a>
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=28&duration=3500&pause=900&color=6C63FF&center=true&vCenter=true&width=900&lines=Welcome+to+my+GitHub!;Building+Impactful+Software;Full+Stack+Developer;Artificial+Intelligence+Enthusiast;Cybersecurity+Learner;Always+Learning+🚀"/>
 
-<br>
-
-<img src="https://komarev.com/ghpvc/?username=shreeyasriram10&label=Profile+Views&style=for-the-badge&color=0e75b6"/>
-
-<img src="https://img.shields.io/github/followers/shreeyasriram10?label=Followers&style=for-the-badge&logo=github"/>
-
-<img src="https://img.shields.io/github/stars/shreeyasriram10?affiliations=OWNER&style=for-the-badge&logo=github"/>
-
-<img src="https://img.shields.io/badge/Location-Chennai,%20India-0ea5e9?style=for-the-badge&logo=googlemaps&logoColor=white"/>
-
-<br><br>
-
-<a href="https://shree-portfolio-bvr9.vercel.app/" target="_blank">
-<img src="https://img.shields.io/badge/🌐%20Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
-<a href="https://github.com/shreeyasriram10/raw/main/Resume.pdf" target="_blank">
-<img src="https://img.shields.io/badge/📄%20Resume-2563EB?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/>
-</a>
-
-<a href="https://github.com/shreeyasriram10?tab=repositories" target="_blank">
-<img src="https://img.shields.io/badge/🚀%20Projects-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/shreeya010/" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:YOUR_EMAIL@example.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
+<p>
 <a href="https://github.com/shreeyasriram10">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/github/followers/shreeyasriram10?label=Followers&logo=github&style=for-the-badge"/>
 </a>
 
-<br><br>
+<img src="https://komarev.com/ghpvc/?username=shreeyasriram10&style=for-the-badge&color=blueviolet"/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=shreeyasriram10&theme=algolia&no-frame=true&margin-w=12&column=7"/>
+</p>
 
 </div>
 
 ---
 
-# 🤖 AI Console
+# 👩‍💻 About Me
 
-```bash
-> booting_shreeya.exe
+```yaml
+Name: Shreeya S
 
-Loading profile............. ██████████ 100%
-Loading AI Projects......... ██████████ 100%
-Loading Research............ ██████████ 100%
-Loading Open Source......... ██████████ 100%
-Loading Hackathons.......... ██████████ 100%
+Education:
+  B.Tech Computer Science Engineering
 
-✔ Welcome!
+Interests:
+  - Full Stack Development
+  - Artificial Intelligence
+  - Cybersecurity
+  - Open Source
+  - Cloud Computing
 
-Hi, I'm Shreeya Sriram.
+Currently Learning:
+  - Advanced React
+  - System Design
+  - Machine Learning
+  - Backend Development
 
-🔬 AI Research Intern
-💻 Full Stack Developer
-🚀 Open Source Contributor
-🏆 Hackathon Enthusiast
+Goal:
+  Build impactful products that solve real-world problems.
+```
 
-Mission:
-Building intelligent software that solves real-world problems using AI,
-full-stack development, and scalable systems.
+---
 
-Status:
-Currently exploring AI, Web Development, Research, and Open Source.
+# 🚀 Tech Stack
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,html,css,react,nodejs,express,mongodb,mysql,firebase,git,github,vscode,figma,linux,postman,vercel&perline=10"/>
+
+</p>
+
+---
+
+# 🌟 Featured Projects
+
+| Project | Description |
+|---------|-------------|
+| 🌸 **Luxora AI Beauty** | AI-powered beauty recommendation platform |
+| 🧠 **MediTwin** | Digital healthcare ecosystem |
+| 💙 **SheRise** | Women empowerment platform |
+| 🎯 **Deepfake Detection** | AI-based media authenticity system |
+| 🛒 **E-Commerce Website** | Full Stack shopping application |
+
+---
+
+# 📊 GitHub Analytics
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=shreeyasriram10&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreeyasriram10&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com?user=shreeyasriram10&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+# 📈 Contribution Graph
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=shreeyasriram10&theme=tokyo-night&hide_border=true"/>
+
+</p>
+
+---
+
+# 🏆 GitHub Trophies
+
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=shreeyasriram10&theme=algolia&no-frame=true&column=4"/>
+
+</p>
+
+---
+
+# 📌 Current Focus
+
+- 🚀 Building scalable Full Stack applications
+- 🤖 Artificial Intelligence
+- 🔐 Cybersecurity
+- 🌍 Open Source Contributions
+- ☁️ Cloud Technologies
+- 💡 Hackathons & Innovation
+
+---
+
+# 📫 Connect With Me
+
+<p align="center">
+
+<a href="https://github.com/shreeyasriram10">
+<img src="https://skillicons.dev/icons?i=github"/>
+</a>
+
+<a href="https://linkedin.com/in/shreeya010">
+<img src="https://skillicons.dev/icons?i=linkedin"/>
+</a>
+
+<a href="mailto:your_email@example.com">
+<img src="https://skillicons.dev/icons?i=gmail"/>
+</a>
+
+</p>
+
+---
+
+<div align="center">
+
+### 💡 "Dream • Build • Learn • Repeat"
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:00C9FF,100:6C63FF"/>
+
+</div>
