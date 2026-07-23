@@ -10,26 +10,26 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=00F0FF&style=for-the-badge" alt="Profile Views"/>
-<img src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?label=Followers&style=for-the-badge&color=B692F6&logo=github" alt="Followers"/>
+<img src="https://img.shields.io/github/followers/shreeyasriram10?label=Followers&style=for-the-badge&color=B692F6&logo=github" alt="Followers"/>
 <img src="https://img.shields.io/badge/Location-Chennai%2C%20India-00F0FF?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
 
 <br/><br/>
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank">
+<a href="https://github.com/shreeyasriram10" target="_blank">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=00F0FF" />
 </a>
-<a href="https://linkedin.com/in/YOUR_LINKEDIN" target="_blank">
+<a href="https://linkedin.com/in/shreeya010" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=00F0FF" />
 </a>
-<a href="https://your-portfolio-link.com" target="_blank">
+<a href="https://https://shree-portfolio-bvr9.vercel.app/" target="_blank">
   <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=00F0FF" />
 </a>
-<a href="mailto:your.email@example.com" target="_blank">
+<a href="mailto:your.shreeyas010@gmail.com" target="_blank">
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=00F0FF" />
 </a>
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
+<img src="https://img.shields.io/github/followers/shreeyasriram10?label=Followers&style=for-the-badge&color=B692F6&logo=github"/>
 
 </div>
 
