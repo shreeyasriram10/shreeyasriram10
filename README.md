@@ -152,7 +152,7 @@ AI-powered beauty & skincare recommendation platform delivering personalized pro
 
 <img src="https://img.shields.io/badge/Status-Active-00F0FF?style=flat-square"/>
 
-[![GitHub](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME/luxora-ai-beauty)
+[![GitHub](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shreeyasriram10/luxora-ai-beauty)
 [![Demo](https://img.shields.io/badge/Live%20Demo-00F0FF?style=flat-square&logo=vercel&logoColor=black)](#)
 
 </td>
@@ -169,7 +169,7 @@ Digital health-twin concept for tracking and simulating patient health metrics t
 
 <img src="https://img.shields.io/badge/Status-In%20Progress-B692F6?style=flat-square"/>
 
-[![GitHub](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME/meditwin)
+[![GitHub](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shreeyasriram10/meditwin)
 [![Demo](https://img.shields.io/badge/Live%20Demo-00F0FF?style=flat-square&logo=vercel&logoColor=black)](#)
 
 </td>
@@ -188,7 +188,7 @@ Platform empowering women through curated resources, mentorship connections, and
 
 <img src="https://img.shields.io/badge/Status-Active-00F0FF?style=flat-square"/>
 
-[![GitHub](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME/sherise)
+[![GitHub](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shreeyasriram10/sherise)
 [![Demo](https://img.shields.io/badge/Live%20Demo-00F0FF?style=flat-square&logo=vercel&logoColor=black)](#)
 
 </td>
@@ -205,7 +205,7 @@ Deep learning system that analyzes visual media to flag manipulated or synthetic
 
 <img src="https://img.shields.io/badge/Status-Completed-00F0FF?style=flat-square"/>
 
-[![GitHub](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME/ai-deepfake-detection)
+[![GitHub](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shreeyasriram10/ai-deepfake-detection)
 [![Demo](https://img.shields.io/badge/Live%20Demo-00F0FF?style=flat-square&logo=vercel&logoColor=black)](#)
 
 </td>
@@ -224,7 +224,7 @@ Secure system enabling digital transactions to be initiated and verified without
 
 <img src="https://img.shields.io/badge/Status-Completed-00F0FF?style=flat-square"/>
 
-[![GitHub](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME/offline-transaction-system)
+[![GitHub](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shreeyasriram10/offline-transaction-system)
 [![Demo](https://img.shields.io/badge/Live%20Demo-00F0FF?style=flat-square&logo=vercel&logoColor=black)](#)
 
 </td>
@@ -243,7 +243,7 @@ Mental wellness companion app offering mood tracking, guided check-ins, and supp
 
 <img src="https://img.shields.io/badge/Status-Active-00F0FF?style=flat-square"/>
 
-[![GitHub](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/YOUR_GITHUB_USERNAME/mindbuddy)
+[![GitHub](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shreeyasriram10/mindbuddy)
 [![Demo](https://img.shields.io/badge/Live%20Demo-00F0FF?style=flat-square&logo=vercel&logoColor=black)](#)
 
 </td>
@@ -252,7 +252,7 @@ Mental wellness companion app offering mood tracking, guided check-ins, and supp
 <br/>
 
 > More projects on my
-> [pinned repositories →](https://github.com/YOUR_GITHUB_USERNAME?tab=repositories)
+> [pinned repositories →](https://github.com/shreeyasriram10?tab=repositories)
 
 </td>
 </tr>
@@ -313,24 +313,24 @@ Mental wellness companion app offering mood tracking, guided check-ins, and supp
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F0FF&icon_color=B692F6&text_color=c9d1d9" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F0FF&text_color=c9d1d9" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=shreeyasriram10&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F0FF&icon_color=B692F6&text_color=c9d1d9" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreeyasriram10&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F0FF&text_color=c9d1d9" />
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=0D1117&ring=00F0FF&fire=B692F6&currStreakLabel=00F0FF" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=shreeyasriram10&theme=tokyonight&hide_border=true&background=0D1117&ring=00F0FF&fire=B692F6&currStreakLabel=00F0FF" />
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00F0FF&line=B692F6&point=ffffff" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=shreeyasriram10&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00F0FF&line=B692F6&point=ffffff" width="100%"/>
 
 <br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=darkhub&no-frame=true&no-bg=true&margin-w=10&column=7" />
+<img src="https://github-profile-trophy.vercel.app/?username=shreeyasriram10&theme=darkhub&no-frame=true&no-bg=true&margin-w=10&column=7" />
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&count_private=true&hide=stars,commits&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F0FF&icon_color=B692F6&text_color=c9d1d9&hide_title=true" title="Repository Statistics" />
+<img src="https://github-readme-stats.vercel.app/api?username=shreeyasriram10&show_icons=true&count_private=true&hide=stars,commits&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F0FF&icon_color=B692F6&text_color=c9d1d9&hide_title=true" title="Repository Statistics" />
 
 </div>
 
@@ -342,7 +342,7 @@ Mental wellness companion app offering mood tracking, guided check-ins, and supp
 
 Always open to collaborating on meaningful projects, research, and open-source contributions.
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME" target="_blank">
+<a href="https://github.com/shreeyasriram10" target="_blank">
   <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=00F0FF"/>
 </a>
 <a href="https://linkedin.com/in/YOUR_LINKEDIN" target="_blank">
