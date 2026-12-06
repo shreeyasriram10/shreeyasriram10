@@ -79,7 +79,7 @@ I care about software that is **honest about what it does** — tested backends,
 
 ### ✦ activity
 
-<p align="center"><img src="./assets/numbers.svg" width="100%" alt="By the numbers: 6 internships; 2× Smart India Hackathon team lead; 284 tests in LOHA DRISHTI; 60+ students mentored; 15 projects built"/></p>
+<p align="center"><img src="./assets/numbers.svg" width="100%" alt="By the numbers: 6 internships; 2× Smart India Hackathon team lead; 7 hackathons; 60+ students mentored; 15 projects built; 16 certifications"/></p>
 
 <p align="center">
   <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shreeyasriram10&theme=default" alt="GitHub stats"/>
