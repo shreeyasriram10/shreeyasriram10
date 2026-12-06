@@ -10,7 +10,7 @@
 .sp{animation:tw 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
 @keyframes tw{0%,100%{opacity:.3;transform:scale(.7)}50%{opacity:1;transform:scale(1.1)}}
 @media (prefers-reduced-motion: reduce){*{animation:none!important}}
-</style></defs>
+.shim{animation:shim 5.5s ease-in-out infinite}@keyframes shim{0%{transform:translateX(-120%)}55%,100%{transform:translateX(220%)}}.pop{animation:pop 3s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes pop{0%,70%,100%{opacity:0;transform:scale(.3)}80%{opacity:1;transform:scale(1.2)}}</style><linearGradient id="shg" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><clipPath id="ph"><rect x="34" y="30" width="352" height="112" rx="10"/></clipPath></defs>
 <g class="card">
 <rect x="20" y="16" width="380" height="258" rx="14" fill="#ffffff" filter="url(#sh)"/>
 <rect x="34" y="30" width="352" height="112" rx="10" fill="url(#g)"/>
@@ -24,4 +24,4 @@
 <text x="40" y="209" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="12.5" fill="#7B6A93">Subsurface ocean temperature from</text>
 <text x="40" y="225" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="12.5" fill="#7B6A93">satellite data — tested Python pipeline.</text>
 <rect x="40" y="237" width="68" height="24" rx="12" fill="#ffffff" stroke="#A2D2FF" stroke-width="1.5"/><text x="74" y="253" text-anchor="middle" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#3D2C5C">Python</text><rect x="115.6" y="237" width="68" height="24" rx="12" fill="#ffffff" stroke="#A2D2FF" stroke-width="1.5"/><text x="149" y="253" text-anchor="middle" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#3D2C5C">xarray</text><rect x="191.2" y="237" width="75" height="24" rx="12" fill="#ffffff" stroke="#A2D2FF" stroke-width="1.5"/><text x="229" y="253" text-anchor="middle" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#3D2C5C">Next.js</text>
-</g></svg>
+</g><g data-anim2="1"><g clip-path="url(#ph)"><rect class="shim" x="34" y="30" width="110" height="112" fill="url(#shg)" transform="skewX(-15)"/></g><path class="pop" d="M66 46 Q67 51 72 52 Q67 53 66 58 Q65 53 60 52 Q65 51 66 46Z" fill="#fff"/><path class="pop" style="animation-delay:1.4s" d="M300 120 Q301 124 305 125 Q301 126 300 130 Q299 126 295 125 Q299 124 300 120Z" fill="#fff"/></g></svg>

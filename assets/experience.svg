@@ -3,7 +3,7 @@
 <linearGradient id="ln" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E0C3FC"/><stop offset=".5" stop-color="#BDE0FE"/><stop offset="1" stop-color="#FDFFB6"/></linearGradient>
 <style>.row{animation:in .9s ease-out both}@keyframes in{from{opacity:0;transform:translateX(14px)}}
 .pulse{animation:p 2s ease-out infinite;transform-box:fill-box;transform-origin:center}@keyframes p{from{opacity:.9;transform:scale(1)}to{opacity:0;transform:scale(2.2)}}
-@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style></defs>
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}.trav{animation:trav 4.5s ease-in-out infinite}@keyframes trav{0%{transform:translateY(0);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateY(310px);opacity:0}}</style></defs>
 <rect width="840" height="462" rx="28" fill="url(#bg)"/>
 <text x="40" y="44" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-style="italic" fill="#3D2C5C">where i've worked</text>
 <rect x="68" y="80" width="4" height="310" rx="2" fill="url(#ln)"/>
@@ -56,4 +56,4 @@
 <rect x="656" y="378" width="124" height="24" rx="12" fill="#FDFFB6"/>
 <text x="718" y="394" text-anchor="middle" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#3D2C5C">Jan – Feb 2025</text>
 </g>
-</svg>
+<g data-anim2="1"><g class="trav"><circle cx="70" cy="80" r="9" fill="#ffffff" opacity=".6"/><circle cx="70" cy="80" r="4.5" fill="#B79CD9"/></g></g></svg>
