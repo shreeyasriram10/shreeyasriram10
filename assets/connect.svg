@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" width="900" height="230" role="img" aria-label="Let's build something together — open to internships, research collaborations and open-source work. Email shreeyas010@gmail.com">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE3EF"/><stop offset=".5" stop-color="#F1E6FF"/><stop offset="1" stop-color="#E2F0FF"/></linearGradient>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="24"/></filter>
+<style>.b1{animation:d 12s ease-in-out infinite alternate}.b2{animation:d 15s ease-in-out -5s infinite alternate}@keyframes d{to{transform:translate(50px,-20px)}}
+.sp{animation:tw 2.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes tw{0%,100%{opacity:.3;transform:scale(.7)}50%{opacity:1;transform:scale(1.1)}}
+.h{animation:beat 1.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.18)}30%{transform:scale(1)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style></defs>
+<rect width="900" height="230" rx="28" fill="url(#bg)"/>
+<g filter="url(#blur)" opacity=".8"><circle class="b1" cx="120" cy="190" r="90" fill="#FFC8DD"/><circle class="b2" cx="800" cy="40" r="100" fill="#BDE0FE"/><circle class="b1" cx="560" cy="210" r="70" fill="#CAFFBF"/></g>
+<rect x="1" y="1" width="898" height="228" rx="27" fill="none" stroke="#ffffff" stroke-width="2"/>
+<path class="sp" d="M110 50 Q111.8 58.2 120 60 Q111.8 61.8 110 70 Q108.2 61.8 100 60 Q108.2 58.2 110 50Z" fill="#E7A9D0"/><path class="sp" d="M800 171 Q801.62 178.38 809 180 Q801.62 181.62 800 189 Q798.38 181.62 791 180 Q798.38 178.38 800 171Z" fill="#B7D3F5"/><path class="sp" d="M760 54 Q761.08 58.92 766 60 Q761.08 61.08 760 66 Q758.92 61.08 754 60 Q758.92 58.92 760 54Z" fill="#C9A7E8"/><path class="sp" d="M180 164 Q181.08 168.92 186 170 Q181.08 171.08 180 176 Q178.92 171.08 174 170 Q178.92 168.92 180 164Z" fill="#F7B98B"/>
+<text x="450" y="92" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-style="italic" fill="#3D2C5C">let's build something together</text>
+<text x="450" y="130" text-anchor="middle" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="16" fill="#7B6A93">open to internships, research collaborations &amp; open-source work</text>
+<rect x="300" y="152" width="300" height="40" rx="20" fill="#ffffff" fill-opacity=".85"/>
+<path class="h" d="M332 166 c-4-6-13-3-12 4 c1 6 12 12 12 12 s11-6 12-12 c1-7-8-10-12-4z" fill="#F4A6C6"/>
+<text x="460" y="178" text-anchor="middle" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#3D2C5C">shreeyas010@gmail.com</text>
+</svg>

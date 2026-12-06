@@ -6,10 +6,11 @@
 
 <p>I build decision-support tools, data pipelines and web products for real problems —<br/>from maritime freight planning to ocean-temperature modelling.</p>
 
-<a href="https://shree-portfolio-bvr9.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-E0C3FC?style=for-the-badge&logo=vercel&logoColor=3D2C5C" alt="Portfolio"/></a>
-<a href="https://www.linkedin.com/in/shreeya010"><img src="https://img.shields.io/badge/LinkedIn-BDE0FE?style=for-the-badge&logo=linkedin&logoColor=3D2C5C" alt="LinkedIn"/></a>
-<a href="mailto:shreeyas010@gmail.com"><img src="https://img.shields.io/badge/Email-FFC8DD?style=for-the-badge&logo=gmail&logoColor=3D2C5C" alt="Email"/></a>
-<a href="https://shree-portfolio-bvr9.vercel.app/Shreeya%20updated%20resume%20for%20companies.pdf"><img src="https://img.shields.io/badge/Resume-FFD6A5?style=for-the-badge&logo=readthedocs&logoColor=3D2C5C" alt="Resume"/></a>
+<a href="https://shree-portfolio-bvr9.vercel.app/"><img src="./assets/btn-portfolio.svg" height="48" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/shreeya010"><img src="./assets/btn-linkedin.svg" height="48" alt="LinkedIn"/></a>
+<a href="mailto:shreeyas010@gmail.com"><img src="./assets/btn-email.svg" height="48" alt="Email"/></a>
+<a href="https://shree-portfolio-bvr9.vercel.app/Shreeya%20updated%20resume%20for%20companies.pdf"><img src="./assets/btn-resume.svg" height="48" alt="Résumé"/></a>
+<br/>
 <img src="https://komarev.com/ghpvc/?username=shreeyasriram10&style=for-the-badge&color=CAFFBF&label=Profile+views" alt="Profile views"/>
 
 </div>
@@ -88,10 +89,10 @@ I care about software that is **honest about what it does** — tested backends,
 
 <br/>
 
-<p align="center"><i>“build with care, ship with honesty.”</i></p>
+<img src="./assets/divider.svg" width="100%" alt=""/>
 
-<div align="center">
-<sub>Open to internship conversations, research collaborations and open-source work — <a href="mailto:shreeyas010@gmail.com">shreeyas010@gmail.com</a></sub>
-</div>
+<p align="center"><a href="mailto:shreeyas010@gmail.com"><img src="./assets/connect.svg" width="100%" alt="Let's build something together — open to internships, research collaborations and open-source work. Email shreeyas010@gmail.com"/></a></p>
+
+<p align="center"><i>“build with care, ship with honesty.”</i></p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFC8DD,35:E0C3FC,70:BDE0FE,100:CAFFBF&height=120&section=footer" width="100%" alt=""/>
