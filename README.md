@@ -1,365 +1,158 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=280&section=header&text=Shreeya%20S&fontSize=70&fontColor=00F0FF&animation=fadeIn&fontAlignY=38&desc=Building%20Intelligence%20into%20the%20Web&descAlignY=55&descSize=20&descColor=B692F6" width="100%"/>
+<h1>Shreeya S</h1>
 
-<br/>
+<p><b>Full-Stack Developer &nbsp;·&nbsp; Applied AI/ML &nbsp;·&nbsp; CS Undergraduate at SRM IST</b></p>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=00F0FF&center=true&vCenter=true&width=650&lines=CS+Undergrad+%40+SRM+Institute+of+Science+and+Technology;AI+%2F+ML+Enthusiast+%7C+Full+Stack+Developer;Turning+Ideas+Into+Scalable+Products;Currently+Building+with+AI+%2B+the+Modern+Web" alt="Typing SVG" />
-</a>
+<p>I build decision-support tools, data pipelines and web products for real problems —<br/>from maritime freight planning to ocean-temperature modelling.</p>
 
-<br/><br/>
-
-<img src="https://img.shields.io/github/followers/shreeyasriram10?label=Followers&style=for-the-badge&color=B692F6&logo=github" alt="Followers"/>
-<img src="https://img.shields.io/badge/Location-Chennai%2C%20India-00F0FF?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
-
-<br/><br/>
-
-<a href="https://github.com/shreeyasriram10" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=00F0FF" />
-</a>
-<a href="https://linkedin.com/in/shreeya010" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=00F0FF" />
-</a>
-<a href="https://https://shree-portfolio-bvr9.vercel.app/" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=00F0FF" />
-</a>
-<a href="mailto:your.shreeyas010@gmail.com" target="_blank">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=00F0FF" />
-</a>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
-<img src="https://img.shields.io/github/followers/shreeyasriram10?label=Followers&style=for-the-badge&color=B692F6&logo=github"/>
+<a href="https://shree-portfolio-bvr9.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/shreeya010"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:shreeyas010@gmail.com"><img src="https://img.shields.io/badge/shreeyas010@gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://shree-portfolio-bvr9.vercel.app/Shreeya%20updated%20resume%20for%20companies.pdf"><img src="https://img.shields.io/badge/Resume-0d1117?style=flat-square&logo=readthedocs&logoColor=white" alt="Resume"/></a>
 
 </div>
 
 <br/>
 
-## 🌌 About Me
+### About
 
-<img align="right" alt="Coding" width="340" src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
+I'm a B.Tech Computer Science student at **SRM Institute of Science and Technology, Ramapuram** (2024 – 2028, CGPA 8.65). Most of what I build starts at a hackathon or a research problem and keeps going after the deadline: a FastAPI decision engine for steel-industry freight, an ocean-data pipeline for INCOIS, offline-first payments for low-connectivity regions.
 
-```yaml
-shreeya:
-  role: "CS Undergraduate | AI & Full-Stack Developer"
-  education: "B.Tech CSE @ SRM Institute of Science and Technology"
-  graduation: "Expected 2028"
-  cgpa: 8.7
-  location: "Chennai, India"
-  mission: >
-    Building impactful software solutions that solve real-world
-    problems through innovation, artificial intelligence, and
-    scalable web technologies.
-  currently:
-    - 🔬 Exploring applied AI/ML through internships & research
-    - 💻 Shipping full-stack products end-to-end
-    - 🌱 Leveling up in system design & scalable architecture
-    - 🤝 Open to collaboration on impactful open-source projects
-```
+I care about software that is **honest about what it does** — tested backends, documented assumptions, and interfaces people can actually use.
 
-<br clear="right"/>
-
-<div align="center">
-
-| 🎓 Education | 📊 CGPA | 📍 Location | 🎯 Focus |
-|:---:|:---:|:---:|:---:|
-| B.Tech CSE, SRM IST | **8.7** | Chennai, India | AI · Full Stack · Scalable Systems |
-
-</div>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
-
-## 🧭 Experience Timeline
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-
-### 🔬 Research Intern
-**SRM Institute of Science and Technology**
-<img src="https://img.shields.io/badge/Status-Ongoing-00F0FF?style=flat-square"/>
-
-Contributing to applied research initiatives, exploring novel approaches at the intersection of AI and real-world problem solving.
-
-</td>
-<td width="50%" valign="top">
-
-### 💻 Software Development Intern
-**CodeVedX**
-`Jul 6, 2026 → Aug 6, 2026`
-<img src="https://img.shields.io/badge/Status-Upcoming-B692F6?style=flat-square"/>
-
-Building and shipping production-grade software features as part of a fast-paced development team.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🌐 Web Development Intern
-**Dezprox**
-<img src="https://img.shields.io/badge/Focus-Full%20Stack-00F0FF?style=flat-square"/>
-
-Designed and developed responsive, modern web applications with a focus on clean UI and performance.
-
-</td>
-<td width="50%" valign="top">
-
-### 🤖 Artificial Intelligence Intern
-**TMIS**
-<img src="https://img.shields.io/badge/Focus-Applied%20AI-B692F6?style=flat-square"/>
-
-Worked on AI-driven solutions, translating models into practical, usable tools.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ⚡ AI/ML Intern
-**InternPe**
-<img src="https://img.shields.io/badge/Focus-Machine%20Learning-00F0FF?style=flat-square"/>
-
-Built and trained ML models, strengthening foundations in data-driven problem solving.
-
-</td>
-<td width="50%" valign="top">
+- **Now** — Research Intern at SRM IST · Google Student Ambassador 2026
+- **Looking for** — SDE, Full-Stack and AI/ML internships (2027)
+- **Learning** — system design, ML evaluation methodology, scalable backends
 
 <br/>
 
-> *"Every internship is a new lens to look at problems — and a new tool to solve them."*
-
-</td>
-</tr>
-</table>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
-
-## 🚀 Featured Projects
-
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
-<h3>🌸 Luxora AI Beauty</h3>
-
-AI-powered beauty & skincare recommendation platform delivering personalized product suggestions using intelligent analysis.
-
-**Tech Stack:**
-<br/>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/AI%2FML-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Status-Active-00F0FF?style=flat-square"/>
-
-[![GitHub](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shreeyasriram10/luxora-ai-beauty)
-[![Demo](https://img.shields.io/badge/Live%20Demo-00F0FF?style=flat-square&logo=vercel&logoColor=black)](#)
-
-</td>
-<td width="50%" valign="top">
-<h3>🩺 MediTwin</h3>
-
-Digital health-twin concept for tracking and simulating patient health metrics to support smarter medical decisions.
-
-**Tech Stack:**
-<br/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Status-In%20Progress-B692F6?style=flat-square"/>
-
-[![GitHub](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shreeyasriram10/meditwin)
-[![Demo](https://img.shields.io/badge/Live%20Demo-00F0FF?style=flat-square&logo=vercel&logoColor=black)](#)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>💙 SheRise</h3>
-
-Platform empowering women through curated resources, mentorship connections, and community-driven growth tools.
-
-**Tech Stack:**
-<br/>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-
-<img src="https://img.shields.io/badge/Status-Active-00F0FF?style=flat-square"/>
-
-[![GitHub](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shreeyasriram10/sherise)
-[![Demo](https://img.shields.io/badge/Live%20Demo-00F0FF?style=flat-square&logo=vercel&logoColor=black)](#)
-
-</td>
-<td width="50%" valign="top">
-<h3>🧠 AI Deepfake Detection</h3>
-
-Deep learning system that analyzes visual media to flag manipulated or synthetically generated content.
-
-**Tech Stack:**
-<br/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Status-Completed-00F0FF?style=flat-square"/>
-
-[![GitHub](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shreeyasriram10/ai-deepfake-detection)
-[![Demo](https://img.shields.io/badge/Live%20Demo-00F0FF?style=flat-square&logo=vercel&logoColor=black)](#)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>💳 Offline Transaction System</h3>
-
-Secure system enabling digital transactions to be initiated and verified without requiring continuous internet connectivity.
-
-**Tech Stack:**
-<br/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Status-Completed-00F0FF?style=flat-square"/>
-
-[![GitHub](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shreeyasriram10/offline-transaction-system)
-[![Demo](https://img.shields.io/badge/Live%20Demo-00F0FF?style=flat-square&logo=vercel&logoColor=black)](#)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>🧘 MindBuddy</h3>
-
-Mental wellness companion app offering mood tracking, guided check-ins, and supportive resources for everyday mental health.
-
-**Tech Stack:**
-<br/>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Status-Active-00F0FF?style=flat-square"/>
-
-[![GitHub](https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/shreeyasriram10/mindbuddy)
-[![Demo](https://img.shields.io/badge/Live%20Demo-00F0FF?style=flat-square&logo=vercel&logoColor=black)](#)
-
-</td>
-<td width="50%" valign="top">
-
-<br/>
-
-> More projects on my
-> [pinned repositories →](https://github.com/shreeyasriram10?tab=repositories)
-
-</td>
-</tr>
-</table>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
-
-## ⚙️ Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,java,c,cpp,py&theme=dark&perline=7" alt="Tech Stack" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/>
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-
-</div>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
-
-## 🏆 Achievements
-
-<div align="center">
+### Selected work
 
 <table>
 <tr>
-<td align="center" width="25%">🏅<br/><b>Smart India<br/>Hackathon</b></td>
-<td align="center" width="25%">🌱<br/><b>Open Source<br/>Contributor</b></td>
-<td align="center" width="25%">🔬<br/><b>Research<br/>Intern</b></td>
-<td align="center" width="25%">💻<br/><b>Software Dev<br/>Intern</b></td>
+<td width="50%" valign="top">
+
+**[LOHA DRISHTI](https://github.com/shreeyasriram10/SIH-INTERNAL-HACKATHON)**<br/>
+<sub>Smart India Hackathon · Ministry of Steel / SAIL</sub>
+
+Team project. Cargo-chartering decision platform that ranks vessel class and discharge port for bulk parcels by cost and risk, with an explainable freight model, multi-voyage planning, role-based auth and a 284-test suite.
+
+<sub><code>FastAPI</code> <code>SQLAlchemy</code> <code>scikit-learn</code> <code>JWT</code> <code>pytest</code></sub> &nbsp; <a href="https://loha-drishti-blue.vercel.app/"><sub>Live demo ↗</sub></a>
+
+</td>
+<td width="50%" valign="top">
+
+**[OceanEmbed](https://github.com/shreeyasriram10/sih-ps-2)**<br/>
+<sub>SIH 2026 · MoES / INCOIS problem statement</sub>
+
+Research project on estimating subsurface ocean temperature from satellite surface fields. Tested Python ingestion pipeline for Copernicus Marine and Argo data; Next.js dashboard prototype; modelling phases in progress.
+
+<sub><code>Python</code> <code>xarray</code> <code>dask</code> <code>Next.js</code> <code>TypeScript</code></sub>
+
+</td>
 </tr>
 <tr>
-<td align="center" width="25%">🧩<br/><b>Logic Play<br/>Technical Club</b></td>
-<td align="center" width="25%">⚡<br/><b>Hackathon<br/>Participant</b></td>
-<td align="center" width="25%">🤖<br/><b>AI<br/>Projects</b></td>
-<td align="center" width="25%">🌐<br/><b>Full Stack<br/>Projects</b></td>
+<td width="50%" valign="top">
+
+**[RenewAI](https://github.com/shreeyasriram10/RESEARCH-INTERN-RENEU)**<br/>
+<sub>Research internship · SRM IST</sub>
+
+Browser-based microgrid simulator: PV and wind physics models, dynamic-programming battery dispatch, forecast and market views, with an in-browser test suite.
+
+<sub><code>JavaScript</code> <code>Dynamic programming</code> <code>MVC</code></sub> &nbsp; <a href="https://researchreneu.vercel.app/"><sub>Live demo ↗</sub></a>
+
+</td>
+<td width="50%" valign="top">
+
+**[OffPay](https://github.com/shreeyasriram10/offline-transaction)**<br/>
+<sub>Fintech · offline-first</sub>
+
+Offline payment prototype: promise tokens for payments made without connectivity, rule-based risk and trust checks, and simulated bank sync once back online.
+
+<sub><code>Node.js</code> <code>Express</code> <code>JavaScript</code> <code>Vercel</code></sub>
+
+</td>
 </tr>
 <tr>
-<td align="center" width="25%">🎖️<br/><b>IBM<br/>Generative AI</b></td>
-<td align="center" width="25%">📜<br/><b>Infosys<br/>Certifications</b></td>
-<td align="center" width="25%">💜<br/><b>SheCodes</b></td>
-<td align="center" width="25%"></td>
+<td width="50%" valign="top">
+
+**[EcoGrid AI](https://github.com/shreeyasriram10/ecogrid-ai)**<br/>
+<sub>Clean energy · full stack</sub>
+
+Renewable microgrid dashboard with physics-based solar and wind estimates, battery scheduling and what-if scenarios, served by an Express REST API.
+
+<sub><code>Node.js</code> <code>Express</code> <code>REST</code> <code>Chart.js</code></sub>
+
+</td>
+<td width="50%" valign="top">
+
+**[Bhoorakshak AI](https://github.com/shreeyasriram10/boorakshak-ai)**<br/>
+<sub>Disaster response · geospatial</sub>
+
+Landslide early-warning and disaster-response dashboard prototype: rule-based risk scoring, district risk zones on a Leaflet map, and analytics charts.
+
+<sub><code>React 19</code> <code>TypeScript</code> <code>Leaflet</code> <code>Recharts</code></sub> &nbsp; <a href="https://boorakshak-ai-cgcf.vercel.app/"><sub>Live demo ↗</sub></a>
+
+</td>
 </tr>
 </table>
 
-</div>
+<sub>More in <a href="https://github.com/shreeyasriram10?tab=repositories">repositories</a> — including an NFC campus-ID prototype, Three.js heritage reconstructions, security labs and open-source contributions.</sub>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
+<br/>
 
-## 📊 GitHub Analytics
+### Experience
+
+| Role | Organisation | Period |
+|:--|:--|:--|
+| Research Intern | SRM Institute of Science and Technology | Apr 2026 – present |
+| Full Stack Developer Intern | CodeShip Private Limited | Jul 2026 – Aug 2026 |
+| Web Development Intern | Dezprox LLP | Nov 2025 – Apr 2026 |
+| Artificial Intelligence Intern | TMIS | Jun 2025 – Jul 2025 |
+| Full Stack Development Intern | Decodelabs | Jun 2025 – Jul 2025 |
+| AI/ML Intern | InternPe | Jan 2025 – Feb 2025 |
+
+### Recognition
+
+- **Smart India Hackathon** — Team Lead, 2024 & 2025 · Top 50
+- **TNWISE 2026 Women's Hackathon** — Finalist
+- **Google Student Ambassador** — 2026
+- **Elite Coders Summer of Code** — Contributor, 2026
+- **Logic Play Technical Club** — Co-Lead, mentored 60+ students
+- Certifications from Google, Google DeepMind, IBM and Infosys Springboard
+
+<br/>
+
+### Toolkit
+
+<table>
+<tr><td><b>Languages</b></td><td>Python · Java · C / C++ · JavaScript · TypeScript · SQL</td></tr>
+<tr><td><b>Frontend</b></td><td>React · Next.js · Tailwind CSS · HTML / CSS</td></tr>
+<tr><td><b>Backend</b></td><td>FastAPI · Node.js · Express · Flask · REST APIs · JWT</td></tr>
+<tr><td><b>AI / Data</b></td><td>scikit-learn · TensorFlow · Pandas · NumPy · xarray · OpenCV</td></tr>
+<tr><td><b>Data stores</b></td><td>SQLite · SQLAlchemy · MongoDB</td></tr>
+<tr><td><b>Tools</b></td><td>Git · GitHub · Vercel · Render · VS Code · pytest</td></tr>
+</table>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,java,cpp,js,ts,react,nextjs,nodejs,express,fastapi,tailwind,sqlite,mongodb,git,vercel&theme=dark&perline=15" alt="Tech icons"/>
+</p>
+
+<br/>
+
+### Activity
+
+<p align="center">
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shreeyasriram10&theme=github_dark" alt="GitHub stats"/>
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shreeyasriram10&theme=github_dark" alt="Repositories by language"/>
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=shreeyasriram10&theme=github-dark-blue&hide_border=true" alt="Contribution streak"/>
+</p>
+
+<br/>
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=shreeyasriram10&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F0FF&icon_color=B692F6&text_color=c9d1d9" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreeyasriram10&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F0FF&text_color=c9d1d9" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=shreeyasriram10&theme=tokyonight&hide_border=true&background=0D1117&ring=00F0FF&fire=B692F6&currStreakLabel=00F0FF" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=shreeyasriram10&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00F0FF&line=B692F6&point=ffffff" width="100%"/>
-
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=shreeyasriram10&theme=darkhub&no-frame=true&no-bg=true&margin-w=10&column=7" />
-
-<br/>
-
-
-</div>
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-Always open to collaborating on meaningful projects, research, and open-source contributions.
-
-<a href="https://github.com/shreeyasriram10" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=00F0FF"/>
-</a>
-<a href="https://linkedin.com/in/YOUR_LINKEDIN" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=00F0FF"/>
-</a>
-<a href="https://your-portfolio-link.com" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=00F0FF"/>
-</a>
-<a href="mailto:your.email@example.com" target="_blank">
-  <img src="https://img.shields.io/badge/Email-Say%20Hi-D14836?style=for-the-badge&logo=gmail&logoColor=00F0FF"/>
-</a>
-
-<br/><br/>
-
-<i>"Building impactful software solutions that solve real-world problems through innovation, AI, and scalable web technologies."</i>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=150&section=footer" width="100%"/>
-
+<sub>Open to internship conversations, research collaborations and open-source work — <a href="mailto:shreeyas010@gmail.com">shreeyas010@gmail.com</a></sub>
 </div>
