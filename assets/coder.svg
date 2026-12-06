@@ -1,31 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320" role="img" aria-label="Animated illustration of a developer coding at a laptop">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0d1117"/>
-      <stop offset="1" stop-color="#161b22"/>
+      <stop offset="0" stop-color="#FDF0F7"/>
+      <stop offset="1" stop-color="#EAF2FF"/>
     </linearGradient>
     <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#0b2545"/>
-      <stop offset="1" stop-color="#0d1117"/>
+      <stop offset="0" stop-color="#4A3970"/>
+      <stop offset="1" stop-color="#2E2347"/>
     </linearGradient>
     <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#c98b62"/>
       <stop offset="1" stop-color="#a86c47"/>
     </linearGradient>
     <linearGradient id="top" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#2f81f7"/>
-      <stop offset="1" stop-color="#1f5fbf"/>
+      <stop offset="0" stop-color="#C8A8F0"/>
+      <stop offset="1" stop-color="#A989DA"/>
     </linearGradient>
     <linearGradient id="lap" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#6e7681"/>
-      <stop offset="1" stop-color="#8b949e"/>
+      <stop offset="0" stop-color="#D9CCE9"/>
+      <stop offset="1" stop-color="#EDE4F7"/>
     </linearGradient>
     <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#58a6ff" stop-opacity="0.45"/>
-      <stop offset="1" stop-color="#58a6ff" stop-opacity="0"/>
+      <stop offset="0" stop-color="#FFC8DD" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#FFC8DD" stop-opacity="0"/>
     </radialGradient>
     <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
-      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000" flood-opacity="0.45"/>
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000" flood-opacity="0.18"/>
     </filter>
     <style>
       .float1{animation:float 4s ease-in-out infinite}
@@ -57,32 +57,32 @@
   </defs>
 
   <!-- card -->
-  <rect x="4" y="4" width="392" height="312" rx="22" fill="url(#bg)" stroke="#30363d"/>
+  <rect x="4" y="4" width="392" height="312" rx="22" fill="url(#bg)" stroke="#ffffff" stroke-width="2"/>
 
   <!-- stars -->
-  <circle class="star" cx="48" cy="40" r="1.8" fill="#8b949e"/>
-  <circle class="star s2" cx="350" cy="58" r="1.6" fill="#8b949e"/>
-  <circle class="star s3" cx="300" cy="26" r="1.4" fill="#8b949e"/>
-  <circle class="star s2" cx="82" cy="250" r="1.4" fill="#8b949e"/>
-  <circle class="star" cx="360" cy="230" r="1.8" fill="#8b949e"/>
+  <circle class="star" cx="48" cy="40" r="1.8" fill="#C9A7E8"/>
+  <circle class="star s2" cx="350" cy="58" r="1.6" fill="#C9A7E8"/>
+  <circle class="star s3" cx="300" cy="26" r="1.4" fill="#C9A7E8"/>
+  <circle class="star s2" cx="82" cy="250" r="1.4" fill="#C9A7E8"/>
+  <circle class="star" cx="360" cy="230" r="1.8" fill="#C9A7E8"/>
 
   <!-- floating tech chips -->
   <g class="float1" filter="url(#soft)">
-    <rect x="34" y="70" width="64" height="36" rx="10" fill="#161b22" stroke="#30363d"/>
-    <text x="66" y="94" font-family="Fira Code, Consolas, monospace" font-size="16" font-weight="700" fill="#58a6ff" text-anchor="middle">&lt;/&gt;</text>
+    <rect x="34" y="70" width="64" height="36" rx="10" fill="#ffffff" stroke="#EADCF7"/>
+    <text x="66" y="94" font-family="Fira Code, Consolas, monospace" font-size="16" font-weight="700" fill="#8E6CC7" text-anchor="middle">&lt;/&gt;</text>
   </g>
   <g class="float2" filter="url(#soft)">
-    <rect x="306" y="88" width="62" height="36" rx="10" fill="#161b22" stroke="#30363d"/>
-    <text x="337" y="111" font-family="Fira Code, Consolas, monospace" font-size="14" font-weight="700" fill="#3fb950" text-anchor="middle">AI/ML</text>
+    <rect x="306" y="88" width="62" height="36" rx="10" fill="#ffffff" stroke="#EADCF7"/>
+    <text x="337" y="111" font-family="Fira Code, Consolas, monospace" font-size="14" font-weight="700" fill="#4FA97A" text-anchor="middle">AI/ML</text>
   </g>
   <g class="float3" filter="url(#soft)">
-    <rect x="300" y="170" width="70" height="36" rx="10" fill="#161b22" stroke="#30363d"/>
-    <text x="335" y="193" font-family="Fira Code, Consolas, monospace" font-size="13" font-weight="700" fill="#d2a8ff" text-anchor="middle">{ API }</text>
+    <rect x="300" y="170" width="70" height="36" rx="10" fill="#ffffff" stroke="#EADCF7"/>
+    <text x="335" y="193" font-family="Fira Code, Consolas, monospace" font-size="13" font-weight="700" fill="#D9739E" text-anchor="middle">{ API }</text>
   </g>
   <g class="float2" filter="url(#soft)">
-    <circle cx="62" cy="176" r="18" fill="#161b22" stroke="#30363d"/>
+    <circle cx="62" cy="176" r="18" fill="#ffffff" stroke="#EADCF7"/>
     <g class="spin">
-      <circle cx="62" cy="176" r="8" fill="none" stroke="#f0883e" stroke-width="3" stroke-dasharray="4 3"/>
+      <circle cx="62" cy="176" r="8" fill="none" stroke="#F2A65A" stroke-width="3" stroke-dasharray="4 3"/>
     </g>
   </g>
 
@@ -100,7 +100,7 @@
     <rect x="190" y="150" width="20" height="20" rx="6" fill="url(#skin)"/>
     <!-- body -->
     <path d="M140 250 Q142 184 200 172 Q258 184 260 250 Z" fill="url(#top)"/>
-    <path d="M186 172 L200 188 L214 172" fill="none" stroke="#1f5fbf" stroke-width="3" stroke-linecap="round"/>
+    <path d="M186 172 L200 188 L214 172" fill="none" stroke="#8E6CC7" stroke-width="3" stroke-linecap="round"/>
     <!-- face -->
     <ellipse cx="200" cy="118" rx="34" ry="38" fill="url(#skin)"/>
     <!-- fringe -->
@@ -109,9 +109,9 @@
     <g class="blink"><ellipse cx="187" cy="120" rx="3.6" ry="4.4" fill="#1b1212"/></g>
     <g class="blink"><ellipse cx="213" cy="120" rx="3.6" ry="4.4" fill="#1b1212"/></g>
     <!-- glasses -->
-    <circle cx="187" cy="120" r="10" fill="none" stroke="#e6edf3" stroke-opacity="0.85" stroke-width="2"/>
-    <circle cx="213" cy="120" r="10" fill="none" stroke="#e6edf3" stroke-opacity="0.85" stroke-width="2"/>
-    <line x1="197" y1="120" x2="203" y2="120" stroke="#e6edf3" stroke-opacity="0.85" stroke-width="2"/>
+    <circle cx="187" cy="120" r="10" fill="none" stroke="#5B4A7A" stroke-opacity="0.9" stroke-width="2"/>
+    <circle cx="213" cy="120" r="10" fill="none" stroke="#5B4A7A" stroke-opacity="0.9" stroke-width="2"/>
+    <line x1="197" y1="120" x2="203" y2="120" stroke="#5B4A7A" stroke-opacity="0.9" stroke-width="2"/>
     <!-- smile & blush -->
     <path d="M191 137 Q200 144 209 137" fill="none" stroke="#6b3a24" stroke-width="2.4" stroke-linecap="round"/>
     <ellipse cx="178" cy="134" rx="5" ry="3" fill="#e5737d" opacity="0.35"/>
@@ -136,7 +136,7 @@
     </g>
     <!-- logo dot -->
     <circle cx="200" cy="300" r="0" fill="#fff"/>
-    <rect x="104" y="290" width="192" height="10" rx="5" fill="#8b949e"/>
+    <rect x="104" y="290" width="192" height="10" rx="5" fill="#C9A7E8"/>
   </g>
 
   <!-- hands -->

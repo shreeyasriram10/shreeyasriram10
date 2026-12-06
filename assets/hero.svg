@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" width="1000" height="320" role="img" aria-label="Shreeya S — Full-Stack Developer and Applied AI/ML">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#FDF0F7"/><stop offset="0.45" stop-color="#F3EAFE"/><stop offset="1" stop-color="#E8F4FF"/></linearGradient>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="28"/></filter>
+<filter id="sh"><feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#B79CD9" flood-opacity="0.35"/></filter>
+<style>
+.b1{animation:d1 14s ease-in-out infinite alternate}
+.b2{animation:d2 17s ease-in-out infinite alternate}
+.b3{animation:d3 12s ease-in-out infinite alternate}
+.b4{animation:d1 19s ease-in-out -6s infinite alternate}
+@keyframes d1{to{transform:translate(70px,30px)}}
+@keyframes d2{to{transform:translate(-80px,20px)}}
+@keyframes d3{to{transform:translate(40px,-35px)}}
+.sp{animation:tw 2.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.s2{animation-delay:.9s}.s3{animation-delay:1.8s}.s4{animation-delay:.4s}.s5{animation-delay:1.3s}
+@keyframes tw{0%,100%{opacity:.25;transform:scale(.7)}50%{opacity:1;transform:scale(1.1)}}
+.chip{animation:fl 5s ease-in-out infinite}
+.c2{animation-delay:-1.7s}.c3{animation-delay:-3.3s}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.fade{animation:in 1.6s ease-out both}
+@keyframes in{from{opacity:0;transform:translateY(10px)}}
+.ul{stroke-dasharray:260;stroke-dashoffset:260;animation:draw 2.2s .6s ease-out forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}.ul{stroke-dashoffset:0}}
+</style>
+</defs>
+<rect width="1000" height="320" rx="28" fill="url(#bg)"/>
+<g filter="url(#blur)" opacity="0.9">
+<circle class="b1" cx="140" cy="80" r="120" fill="#FFC8DD"/>
+<circle class="b2" cx="860" cy="70" r="130" fill="#BDE0FE"/>
+<circle class="b3" cx="760" cy="270" r="110" fill="#CDB4DB"/>
+<circle class="b4" cx="300" cy="290" r="100" fill="#FFD6A5"/>
+<circle class="b2" cx="520" cy="40" r="80" fill="#CAFFBF" opacity="0.7"/>
+</g>
+<rect x="1" y="1" width="998" height="318" rx="27" fill="none" stroke="#ffffff" stroke-opacity="0.9" stroke-width="2"/>
+<!-- sparkles -->
+<path class="sp " d="M92 49 Q93.6 56.4 101 58 Q93.6 59.6 92 67 Q90.4 59.6 83 58 Q90.4 56.4 92 49Z" fill="#B79CD9"/><path class="sp s2" d="M905 219 Q906.6 226.4 914 228 Q906.6 229.6 905 237 Q903.4 229.6 896 228 Q903.4 226.4 905 219Z" fill="#F4A6C6"/><path class="sp s3" d="M640 49 Q641.6 56.4 649 58 Q641.6 59.6 640 67 Q638.4 59.6 631 58 Q638.4 56.4 640 49Z" fill="#9CC9F5"/><path class="sp s4" d="M330 241 Q331.6 248.4 339 250 Q331.6 251.6 330 259 Q328.4 251.6 321 250 Q328.4 248.4 330 241Z" fill="#F7B98B"/><path class="sp s5" d="M950 51 Q951.6 58.4 959 60 Q951.6 61.6 950 69 Q948.4 61.6 941 60 Q948.4 58.4 950 51Z" fill="#B79CD9"/><path class="sp s3" d="M60 251 Q61.6 258.4 69 260 Q61.6 261.6 60 269 Q58.4 261.6 51 260 Q58.4 258.4 60 251Z" fill="#9CC9F5"/><path class="sp s2" d="M560 271 Q561.6 278.4 569 280 Q561.6 281.6 560 289 Q558.4 281.6 551 280 Q558.4 278.4 560 271Z" fill="#B79CD9"/>
+<g class="fade">
+<text x="500" y="128" text-anchor="middle" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="15" letter-spacing="5" fill="#7B6A93">HELLO, I'M</text>
+<text x="500" y="196" text-anchor="middle" font-family="Georgia, 'Playfair Display', 'Times New Roman', serif" font-size="74" font-style="italic" fill="#3D2C5C">Shreeya S</text>
+<path class="ul" d="M380 214 Q500 232 620 212" fill="none" stroke="#FFAFCC" stroke-width="5" stroke-linecap="round"/>
+<text x="500" y="250" text-anchor="middle" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="18" fill="#7B6A93">full-stack developer · applied AI/ML · CS @ SRM IST</text>
+</g>
+<g font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="13" font-weight="600">
+<g class="chip" filter="url(#sh)"><rect x="60" y="120" width="118" height="34" rx="17" fill="#ffffff" fill-opacity="0.85"/><text x="119" y="142" text-anchor="middle" fill="#3D2C5C">✎ building daily</text></g>
+<g class="chip c2" filter="url(#sh)"><rect x="826" y="118" width="120" height="34" rx="17" fill="#ffffff" fill-opacity="0.85"/><text x="886" y="140" text-anchor="middle" fill="#3D2C5C">✦ open to intern</text></g>
+<g class="chip c3" filter="url(#sh)"><rect x="808" y="168" width="138" height="34" rx="17" fill="#ffffff" fill-opacity="0.85"/><text x="877" y="190" text-anchor="middle" fill="#3D2C5C">♡ chennai, india</text></g>
+</g>
+</svg>

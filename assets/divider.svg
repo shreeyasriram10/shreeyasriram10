@@ -1,7 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 12" width="1000" height="12" preserveAspectRatio="none" role="img" aria-label="">
-<defs><linearGradient id="d" x1="0" x2="1" gradientUnits="objectBoundingBox"><stop offset="0.000" stop-color="#7F5AF0"/><stop offset="0.143" stop-color="#3B82F6"/><stop offset="0.286" stop-color="#00D9FF"/><stop offset="0.429" stop-color="#2CB67D"/><stop offset="0.571" stop-color="#FFD803"/><stop offset="0.714" stop-color="#FF8906"/><stop offset="0.857" stop-color="#E53170"/><stop offset="1.000" stop-color="#7F5AF0"/>
-<animate attributeName="x1" values="0;-1;0" dur="8s" repeatCount="indefinite"/>
-<animate attributeName="x2" values="1;0;1" dur="8s" repeatCount="indefinite"/>
-</linearGradient></defs>
-<rect x="0" y="4" width="1000" height="4" rx="2" fill="url(#d)"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 24" width="1000" height="24" role="img" aria-label="">
+<defs><linearGradient id="d" x1="0" x2="1"><stop offset="0.000" stop-color="#FFAFCC"/><stop offset="0.167" stop-color="#CDB4DB"/><stop offset="0.333" stop-color="#BDE0FE"/><stop offset="0.500" stop-color="#CAFFBF"/><stop offset="0.667" stop-color="#FDFFB6"/><stop offset="0.833" stop-color="#FFD6A5"/><stop offset="1.000" stop-color="#FFAFCC"/><animate attributeName="x1" values="0;-1;0" dur="10s" repeatCount="indefinite"/><animate attributeName="x2" values="1;0;1" dur="10s" repeatCount="indefinite"/></linearGradient>
+<style>.s{animation:tw 2.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes tw{0%,100%{opacity:.4;transform:scale(.8)}50%{opacity:1;transform:scale(1.15)}}</style></defs>
+<rect x="0" y="10" width="470" height="4" rx="2" fill="url(#d)"/><rect x="530" y="10" width="470" height="4" rx="2" fill="url(#d)"/>
+<path class="s" d="M500 2 Q502 10 510 12 Q502 14 500 22 Q498 14 490 12 Q498 10 500 2Z" fill="#E7A9D0"/>
 </svg>

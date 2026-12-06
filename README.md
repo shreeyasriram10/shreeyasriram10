@@ -1,22 +1,22 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,35:3B82F6,70:00D9FF,100:2CB67D&height=230&section=header&text=Shreeya%20S&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20Applied%20AI%2FML&descSize=18&descAlignY=58&descColor=E6EDF3&animation=twinkling" width="100%" alt="Shreeya S — Full-Stack Developer · Applied AI/ML"/>
+<img src="./assets/hero.svg" width="100%" alt="Shreeya S — full-stack developer, applied AI/ML, CS at SRM IST"/>
 
-<a href="https://shree-portfolio-bvr9.vercel.app/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=E53170&center=true&vCenter=true&width=640&height=40&lines=CS+Undergraduate+%40+SRM+IST+%C2%B7+Class+of+2028;Building+decision-support+tools+and+data+pipelines;FastAPI+%C2%B7+React+%C2%B7+Next.js+%C2%B7+scikit-learn;Open+to+SDE+%2F+Full-Stack+%2F+AI-ML+internships" alt="Typing intro"/></a>
+<a href="https://shree-portfolio-bvr9.vercel.app/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=B07CC6&center=true&vCenter=true&width=640&height=40&lines=CS+Undergraduate+%40+SRM+IST+%C2%B7+Class+of+2028;Building+decision-support+tools+and+data+pipelines;FastAPI+%C2%B7+React+%C2%B7+Next.js+%C2%B7+scikit-learn;Open+to+SDE+%2F+Full-Stack+%2F+AI-ML+internships" alt="Typing intro"/></a>
 
 <p>I build decision-support tools, data pipelines and web products for real problems —<br/>from maritime freight planning to ocean-temperature modelling.</p>
 
-<a href="https://shree-portfolio-bvr9.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-7F5AF0?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="https://www.linkedin.com/in/shreeya010"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:shreeyas010@gmail.com"><img src="https://img.shields.io/badge/Email-E53170?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://shree-portfolio-bvr9.vercel.app/Shreeya%20updated%20resume%20for%20companies.pdf"><img src="https://img.shields.io/badge/Resume-FF8906?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume"/></a>
-<img src="https://komarev.com/ghpvc/?username=shreeyasriram10&style=for-the-badge&color=2CB67D&label=Profile+views" alt="Profile views"/>
+<a href="https://shree-portfolio-bvr9.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-E0C3FC?style=for-the-badge&logo=vercel&logoColor=3D2C5C" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/shreeya010"><img src="https://img.shields.io/badge/LinkedIn-BDE0FE?style=for-the-badge&logo=linkedin&logoColor=3D2C5C" alt="LinkedIn"/></a>
+<a href="mailto:shreeyas010@gmail.com"><img src="https://img.shields.io/badge/Email-FFC8DD?style=for-the-badge&logo=gmail&logoColor=3D2C5C" alt="Email"/></a>
+<a href="https://shree-portfolio-bvr9.vercel.app/Shreeya%20updated%20resume%20for%20companies.pdf"><img src="https://img.shields.io/badge/Resume-FFD6A5?style=for-the-badge&logo=readthedocs&logoColor=3D2C5C" alt="Resume"/></a>
+<img src="https://komarev.com/ghpvc/?username=shreeyasriram10&style=for-the-badge&color=CAFFBF&label=Profile+views" alt="Profile views"/>
 
 </div>
 
 <br/>
 
-### About
+### ✦ about me
 
 <img align="right" width="330" src="./assets/coder.svg" alt="Animated illustration of Shreeya coding"/>
 
@@ -34,7 +34,7 @@ I care about software that is **honest about what it does** — tested backends,
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-### Selected work
+### ✦ selected work
 
 <table>
 <tr>
@@ -45,7 +45,7 @@ I care about software that is **honest about what it does** — tested backends,
 
 Team project. Cargo-chartering decision platform that ranks vessel class and discharge port for bulk parcels by cost and risk, with an explainable freight model, multi-voyage planning, role-based auth and a 284-test suite.
 
-<sub><img src="https://img.shields.io/badge/FastAPI-7F5AF0?style=flat-square&labelColor=7F5AF0&color=7F5AF0&logoColor=white" alt="FastAPI"/> <img src="https://img.shields.io/badge/SQLAlchemy-3B82F6?style=flat-square&labelColor=3B82F6&color=3B82F6&logoColor=white" alt="SQLAlchemy"/> <img src="https://img.shields.io/badge/scikit--learn-00D9FF?style=flat-square&labelColor=00D9FF&color=00D9FF&logoColor=white" alt="scikit-learn"/> <img src="https://img.shields.io/badge/JWT-2CB67D?style=flat-square&labelColor=2CB67D&color=2CB67D&logoColor=white" alt="JWT"/> <img src="https://img.shields.io/badge/pytest-FF8906?style=flat-square&labelColor=FF8906&color=FF8906&logoColor=white" alt="pytest"/></sub> &nbsp; <a href="https://loha-drishti-blue.vercel.app/"><sub>Live demo ↗</sub></a>
+<sub><img src="https://img.shields.io/badge/FastAPI-E0C3FC?style=flat-square&labelColor=E0C3FC&color=E0C3FC&logoColor=3D2C5C" alt="FastAPI"/> <img src="https://img.shields.io/badge/SQLAlchemy-BDE0FE?style=flat-square&labelColor=BDE0FE&color=BDE0FE&logoColor=3D2C5C" alt="SQLAlchemy"/> <img src="https://img.shields.io/badge/scikit--learn-A2D2FF?style=flat-square&labelColor=A2D2FF&color=A2D2FF&logoColor=3D2C5C" alt="scikit-learn"/> <img src="https://img.shields.io/badge/JWT-CAFFBF?style=flat-square&labelColor=CAFFBF&color=CAFFBF&logoColor=3D2C5C" alt="JWT"/> <img src="https://img.shields.io/badge/pytest-FFD6A5?style=flat-square&labelColor=FFD6A5&color=FFD6A5&logoColor=3D2C5C" alt="pytest"/></sub> &nbsp; <a href="https://loha-drishti-blue.vercel.app/"><sub>Live demo ↗</sub></a>
 
 </td>
 <td width="50%" valign="top">
@@ -55,7 +55,7 @@ Team project. Cargo-chartering decision platform that ranks vessel class and dis
 
 Research project on estimating subsurface ocean temperature from satellite surface fields. Tested Python ingestion pipeline for Copernicus Marine and Argo data; Next.js dashboard prototype; modelling phases in progress.
 
-<sub><img src="https://img.shields.io/badge/Python-E53170?style=flat-square&labelColor=E53170&color=E53170&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/xarray-FFD803?style=flat-square&labelColor=FFD803&color=FFD803&logoColor=white" alt="xarray"/> <img src="https://img.shields.io/badge/dask-7F5AF0?style=flat-square&labelColor=7F5AF0&color=7F5AF0&logoColor=white" alt="dask"/> <img src="https://img.shields.io/badge/Next.js-3B82F6?style=flat-square&labelColor=3B82F6&color=3B82F6&logoColor=white" alt="Next.js"/> <img src="https://img.shields.io/badge/TypeScript-00D9FF?style=flat-square&labelColor=00D9FF&color=00D9FF&logoColor=white" alt="TypeScript"/></sub>
+<sub><img src="https://img.shields.io/badge/Python-FFC8DD?style=flat-square&labelColor=FFC8DD&color=FFC8DD&logoColor=3D2C5C" alt="Python"/> <img src="https://img.shields.io/badge/xarray-FDFFB6?style=flat-square&labelColor=FDFFB6&color=FDFFB6&logoColor=3D2C5C" alt="xarray"/> <img src="https://img.shields.io/badge/dask-E0C3FC?style=flat-square&labelColor=E0C3FC&color=E0C3FC&logoColor=3D2C5C" alt="dask"/> <img src="https://img.shields.io/badge/Next.js-BDE0FE?style=flat-square&labelColor=BDE0FE&color=BDE0FE&logoColor=3D2C5C" alt="Next.js"/> <img src="https://img.shields.io/badge/TypeScript-A2D2FF?style=flat-square&labelColor=A2D2FF&color=A2D2FF&logoColor=3D2C5C" alt="TypeScript"/></sub>
 
 </td>
 </tr>
@@ -67,7 +67,7 @@ Research project on estimating subsurface ocean temperature from satellite surfa
 
 Browser-based microgrid simulator: PV and wind physics models, dynamic-programming battery dispatch, forecast and market views, with an in-browser test suite.
 
-<sub><img src="https://img.shields.io/badge/JavaScript-2CB67D?style=flat-square&labelColor=2CB67D&color=2CB67D&logoColor=white" alt="JavaScript"/> <img src="https://img.shields.io/badge/Dynamic%20programming-FF8906?style=flat-square&labelColor=FF8906&color=FF8906&logoColor=white" alt="Dynamic programming"/> <img src="https://img.shields.io/badge/MVC-E53170?style=flat-square&labelColor=E53170&color=E53170&logoColor=white" alt="MVC"/></sub> &nbsp; <a href="https://researchreneu.vercel.app/"><sub>Live demo ↗</sub></a>
+<sub><img src="https://img.shields.io/badge/JavaScript-CAFFBF?style=flat-square&labelColor=CAFFBF&color=CAFFBF&logoColor=3D2C5C" alt="JavaScript"/> <img src="https://img.shields.io/badge/Dynamic%20programming-FFD6A5?style=flat-square&labelColor=FFD6A5&color=FFD6A5&logoColor=3D2C5C" alt="Dynamic programming"/> <img src="https://img.shields.io/badge/MVC-FFC8DD?style=flat-square&labelColor=FFC8DD&color=FFC8DD&logoColor=3D2C5C" alt="MVC"/></sub> &nbsp; <a href="https://researchreneu.vercel.app/"><sub>Live demo ↗</sub></a>
 
 </td>
 <td width="50%" valign="top">
@@ -77,7 +77,7 @@ Browser-based microgrid simulator: PV and wind physics models, dynamic-programmi
 
 Offline payment prototype: promise tokens for payments made without connectivity, rule-based risk and trust checks, and simulated bank sync once back online.
 
-<sub><img src="https://img.shields.io/badge/Node.js-FFD803?style=flat-square&labelColor=FFD803&color=FFD803&logoColor=white" alt="Node.js"/> <img src="https://img.shields.io/badge/Express-7F5AF0?style=flat-square&labelColor=7F5AF0&color=7F5AF0&logoColor=white" alt="Express"/> <img src="https://img.shields.io/badge/JavaScript-3B82F6?style=flat-square&labelColor=3B82F6&color=3B82F6&logoColor=white" alt="JavaScript"/> <img src="https://img.shields.io/badge/Vercel-00D9FF?style=flat-square&labelColor=00D9FF&color=00D9FF&logoColor=white" alt="Vercel"/></sub>
+<sub><img src="https://img.shields.io/badge/Node.js-FDFFB6?style=flat-square&labelColor=FDFFB6&color=FDFFB6&logoColor=3D2C5C" alt="Node.js"/> <img src="https://img.shields.io/badge/Express-E0C3FC?style=flat-square&labelColor=E0C3FC&color=E0C3FC&logoColor=3D2C5C" alt="Express"/> <img src="https://img.shields.io/badge/JavaScript-BDE0FE?style=flat-square&labelColor=BDE0FE&color=BDE0FE&logoColor=3D2C5C" alt="JavaScript"/> <img src="https://img.shields.io/badge/Vercel-A2D2FF?style=flat-square&labelColor=A2D2FF&color=A2D2FF&logoColor=3D2C5C" alt="Vercel"/></sub>
 
 </td>
 </tr>
@@ -89,7 +89,7 @@ Offline payment prototype: promise tokens for payments made without connectivity
 
 Renewable microgrid dashboard with physics-based solar and wind estimates, battery scheduling and what-if scenarios, served by an Express REST API.
 
-<sub><img src="https://img.shields.io/badge/Node.js-2CB67D?style=flat-square&labelColor=2CB67D&color=2CB67D&logoColor=white" alt="Node.js"/> <img src="https://img.shields.io/badge/Express-FF8906?style=flat-square&labelColor=FF8906&color=FF8906&logoColor=white" alt="Express"/> <img src="https://img.shields.io/badge/REST-E53170?style=flat-square&labelColor=E53170&color=E53170&logoColor=white" alt="REST"/> <img src="https://img.shields.io/badge/Chart.js-FFD803?style=flat-square&labelColor=FFD803&color=FFD803&logoColor=white" alt="Chart.js"/></sub>
+<sub><img src="https://img.shields.io/badge/Node.js-CAFFBF?style=flat-square&labelColor=CAFFBF&color=CAFFBF&logoColor=3D2C5C" alt="Node.js"/> <img src="https://img.shields.io/badge/Express-FFD6A5?style=flat-square&labelColor=FFD6A5&color=FFD6A5&logoColor=3D2C5C" alt="Express"/> <img src="https://img.shields.io/badge/REST-FFC8DD?style=flat-square&labelColor=FFC8DD&color=FFC8DD&logoColor=3D2C5C" alt="REST"/> <img src="https://img.shields.io/badge/Chart.js-FDFFB6?style=flat-square&labelColor=FDFFB6&color=FDFFB6&logoColor=3D2C5C" alt="Chart.js"/></sub>
 
 </td>
 <td width="50%" valign="top">
@@ -99,7 +99,7 @@ Renewable microgrid dashboard with physics-based solar and wind estimates, batte
 
 Landslide early-warning and disaster-response dashboard prototype: rule-based risk scoring, district risk zones on a Leaflet map, and analytics charts.
 
-<sub><img src="https://img.shields.io/badge/React%2019-7F5AF0?style=flat-square&labelColor=7F5AF0&color=7F5AF0&logoColor=white" alt="React 19"/> <img src="https://img.shields.io/badge/TypeScript-3B82F6?style=flat-square&labelColor=3B82F6&color=3B82F6&logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/Leaflet-00D9FF?style=flat-square&labelColor=00D9FF&color=00D9FF&logoColor=white" alt="Leaflet"/> <img src="https://img.shields.io/badge/Recharts-2CB67D?style=flat-square&labelColor=2CB67D&color=2CB67D&logoColor=white" alt="Recharts"/></sub> &nbsp; <a href="https://boorakshak-ai-cgcf.vercel.app/"><sub>Live demo ↗</sub></a>
+<sub><img src="https://img.shields.io/badge/React%2019-E0C3FC?style=flat-square&labelColor=E0C3FC&color=E0C3FC&logoColor=3D2C5C" alt="React 19"/> <img src="https://img.shields.io/badge/TypeScript-BDE0FE?style=flat-square&labelColor=BDE0FE&color=BDE0FE&logoColor=3D2C5C" alt="TypeScript"/> <img src="https://img.shields.io/badge/Leaflet-A2D2FF?style=flat-square&labelColor=A2D2FF&color=A2D2FF&logoColor=3D2C5C" alt="Leaflet"/> <img src="https://img.shields.io/badge/Recharts-CAFFBF?style=flat-square&labelColor=CAFFBF&color=CAFFBF&logoColor=3D2C5C" alt="Recharts"/></sub> &nbsp; <a href="https://boorakshak-ai-cgcf.vercel.app/"><sub>Live demo ↗</sub></a>
 
 </td>
 </tr>
@@ -111,7 +111,7 @@ Landslide early-warning and disaster-response dashboard prototype: rule-based ri
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-### Experience
+### ✦ experience
 
 | Role | Organisation | Period |
 |:--|:--|:--|
@@ -124,7 +124,7 @@ Landslide early-warning and disaster-response dashboard prototype: rule-based ri
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-### Recognition
+### ✦ recognition
 
 - **Smart India Hackathon** — Team Lead, 2024 & 2025 · Top 50
 - **TNWISE 2026 Women's Hackathon** — Finalist
@@ -137,7 +137,7 @@ Landslide early-warning and disaster-response dashboard prototype: rule-based ri
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-### Toolkit
+### ✦ toolkit
 
 <p align="center"><img src="./assets/stack-3d.svg" width="100%" alt="3D tech stack"/></p>
 
@@ -151,27 +151,29 @@ Landslide early-warning and disaster-response dashboard prototype: rule-based ri
 </table>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,java,cpp,js,ts,react,nextjs,nodejs,express,fastapi,tailwind,sqlite,mongodb,git,vercel&theme=dark&perline=15" alt="Tech icons"/>
+  <img src="https://skillicons.dev/icons?i=py,java,cpp,js,ts,react,nextjs,nodejs,express,fastapi,tailwind,sqlite,mongodb,git,vercel&theme=light&perline=15" alt="Tech icons"/>
 </p>
 
 <br/>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
-### Activity
+### ✦ activity
 
 <p align="center">
-  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shreeyasriram10&theme=radical" alt="GitHub stats"/>
-  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shreeyasriram10&theme=radical" alt="Repositories by language"/>
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shreeyasriram10&theme=default" alt="GitHub stats"/>
+  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shreeyasriram10&theme=default" alt="Repositories by language"/>
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=shreeyasriram10&theme=radical&hide_border=true" alt="Contribution streak"/>
+  <img src="https://streak-stats.demolab.com/?user=shreeyasriram10&hide_border=true&background=FDF0F7&ring=CDB4DB&fire=FFAFCC&currStreakNum=3D2C5C&sideNums=3D2C5C&currStreakLabel=8E6CC7&sideLabels=7B6A93&dates=7B6A93&stroke=EADCF7" alt="Contribution streak"/>
 </p>
 
 <br/>
+
+<p align="center"><i>“build with care, ship with honesty.”</i></p>
 
 <div align="center">
 <sub>Open to internship conversations, research collaborations and open-source work — <a href="mailto:shreeyas010@gmail.com">shreeyas010@gmail.com</a></sub>
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2CB67D,35:00D9FF,70:3B82F6,100:7F5AF0&height=120&section=footer" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFC8DD,35:E0C3FC,70:BDE0FE,100:CAFFBF&height=120&section=footer" width="100%" alt=""/>
