@@ -24,11 +24,9 @@ I'm a B.Tech Computer Science student at **SRM Institute of Science and Technolo
 
 I care about software that is **honest about what it does** — tested backends, documented assumptions, and interfaces people can actually use.
 
-- **Now** — Research Intern at SRM IST · Google Student Ambassador 2026
-- **Looking for** — SDE, Full-Stack and AI/ML internships (2027)
-- **Learning** — system design, ML evaluation methodology, scalable backends
-
 <br clear="right"/>
+
+<p align="center"><img src="./assets/currently.svg" width="70%" alt="Currently: Research Intern at SRM IST; Google Student Ambassador; learning system design and ML evaluation; looking for SDE, full-stack and AI/ML internships"/></p>
 
 <br/>
 
@@ -66,14 +64,7 @@ I care about software that is **honest about what it does** — tested backends,
 
 ### ✦ recognition
 
-- **Smart India Hackathon** — Team Lead, 2024 & 2025 · Top 50
-- **TNWISE 2026 Women's Hackathon** — Finalist
-- **Google Student Ambassador** — 2026
-- **Elite Coders Summer of Code** — Contributor, 2026
-- **Logic Play Technical Club** — Co-Lead, mentored 60+ students
-- Certifications from Google, Google DeepMind, IBM and Infosys Springboard
-
-<br/>
+<p align="center"><img src="./assets/recognition.svg" width="100%" alt="Recognition: Smart India Hackathon Team Lead 2024 and 2025, Top 50; TNWISE 2026 Women's Hackathon finalist; Google Student Ambassador 2026; Elite Coders Summer of Code contributor, 2026; Logic Play Technical Club co-lead, mentored 60+ students; certifications from Google, Google DeepMind, IBM and Infosys Springboard"/></p>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
@@ -81,20 +72,7 @@ I care about software that is **honest about what it does** — tested backends,
 
 <p align="center"><img src="./assets/stack-3d.svg" width="100%" alt="3D tech stack"/></p>
 
-<table>
-<tr><td><b>Languages</b></td><td>Python · Java · C / C++ · JavaScript · TypeScript · SQL</td></tr>
-<tr><td><b>Frontend</b></td><td>React · Next.js · Tailwind CSS · HTML / CSS</td></tr>
-<tr><td><b>Backend</b></td><td>FastAPI · Node.js · Express · Flask · REST APIs · JWT</td></tr>
-<tr><td><b>AI / Data</b></td><td>scikit-learn · TensorFlow · Pandas · NumPy · xarray · OpenCV</td></tr>
-<tr><td><b>Data stores</b></td><td>SQLite · SQLAlchemy · MongoDB</td></tr>
-<tr><td><b>Tools</b></td><td>Git · GitHub · Vercel · Render · VS Code · pytest</td></tr>
-</table>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,java,cpp,js,ts,react,nextjs,nodejs,express,fastapi,tailwind,sqlite,mongodb,git,vercel&theme=light&perline=15" alt="Tech icons"/>
-</p>
-
-<br/>
+<p align="center"><img src="./assets/skills.svg" width="100%" alt="Skills — languages: Python, Java, C/C++, JavaScript, TypeScript, SQL; frontend: React, Next.js, Tailwind CSS, HTML/CSS; backend: FastAPI, Node.js, Express, Flask, REST APIs, JWT; AI/data: scikit-learn, TensorFlow, Pandas, NumPy, xarray, OpenCV; data stores: SQLite, SQLAlchemy, MongoDB; tools: Git, GitHub, Vercel, Render, VS Code, pytest"/></p>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
