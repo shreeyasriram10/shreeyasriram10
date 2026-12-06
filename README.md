@@ -18,6 +18,8 @@
 
 ### About
 
+<img align="right" width="330" src="./assets/coder.svg" alt="Animated illustration of Shreeya coding"/>
+
 I'm a B.Tech Computer Science student at **SRM Institute of Science and Technology, Ramapuram** (2024 – 2028, CGPA 8.65). Most of what I build starts at a hackathon or a research problem and keeps going after the deadline: a FastAPI decision engine for steel-industry freight, an ocean-data pipeline for INCOIS, offline-first payments for low-connectivity regions.
 
 I care about software that is **honest about what it does** — tested backends, documented assumptions, and interfaces people can actually use.
@@ -25,6 +27,8 @@ I care about software that is **honest about what it does** — tested backends,
 - **Now** — Research Intern at SRM IST · Google Student Ambassador 2026
 - **Looking for** — SDE, Full-Stack and AI/ML internships (2027)
 - **Learning** — system design, ML evaluation methodology, scalable backends
+
+<br clear="right"/>
 
 <br/>
 
