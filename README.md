@@ -1,15 +1,16 @@
 <div align="center">
 
-<h1>Shreeya S</h1>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=220&section=header&text=Shreeya%20S&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20Applied%20AI%2FML&descSize=18&descAlignY=58&descColor=8b949e&animation=fadeIn" width="100%" alt="Shreeya S — Full-Stack Developer · Applied AI/ML"/>
 
-<p><b>Full-Stack Developer &nbsp;·&nbsp; Applied AI/ML &nbsp;·&nbsp; CS Undergraduate at SRM IST</b></p>
+<a href="https://shree-portfolio-bvr9.vercel.app/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=640&height=40&lines=CS+Undergraduate+%40+SRM+IST+%C2%B7+Class+of+2028;Building+decision-support+tools+and+data+pipelines;FastAPI+%C2%B7+React+%C2%B7+Next.js+%C2%B7+scikit-learn;Open+to+SDE+%2F+Full-Stack+%2F+AI-ML+internships" alt="Typing intro"/></a>
 
 <p>I build decision-support tools, data pipelines and web products for real problems —<br/>from maritime freight planning to ocean-temperature modelling.</p>
 
-<a href="https://shree-portfolio-bvr9.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-<a href="https://www.linkedin.com/in/shreeya010"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:shreeyas010@gmail.com"><img src="https://img.shields.io/badge/shreeyas010@gmail.com-0d1117?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://shree-portfolio-bvr9.vercel.app/Shreeya%20updated%20resume%20for%20companies.pdf"><img src="https://img.shields.io/badge/Resume-0d1117?style=flat-square&logo=readthedocs&logoColor=white" alt="Resume"/></a>
+<a href="https://shree-portfolio-bvr9.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/shreeya010"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:shreeyas010@gmail.com"><img src="https://img.shields.io/badge/Email-1f6feb?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://shree-portfolio-bvr9.vercel.app/Shreeya%20updated%20resume%20for%20companies.pdf"><img src="https://img.shields.io/badge/Resume-161b22?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume"/></a>
+<img src="https://komarev.com/ghpvc/?username=shreeyasriram10&style=for-the-badge&color=1f6feb&label=Profile+views" alt="Profile views"/>
 
 </div>
 
@@ -156,3 +157,5 @@ Landslide early-warning and disaster-response dashboard prototype: rule-based ri
 <div align="center">
 <sub>Open to internship conversations, research collaborations and open-source work — <a href="mailto:shreeyas010@gmail.com">shreeyas010@gmail.com</a></sub>
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,50:161b22,100:0d1117&height=110&section=footer" width="100%" alt=""/>
