@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 12" width="1000" height="12" preserveAspectRatio="none" role="img" aria-label="">
+<defs><linearGradient id="d" x1="0" x2="1" gradientUnits="objectBoundingBox"><stop offset="0.000" stop-color="#7F5AF0"/><stop offset="0.143" stop-color="#3B82F6"/><stop offset="0.286" stop-color="#00D9FF"/><stop offset="0.429" stop-color="#2CB67D"/><stop offset="0.571" stop-color="#FFD803"/><stop offset="0.714" stop-color="#FF8906"/><stop offset="0.857" stop-color="#E53170"/><stop offset="1.000" stop-color="#7F5AF0"/>
+<animate attributeName="x1" values="0;-1;0" dur="8s" repeatCount="indefinite"/>
+<animate attributeName="x2" values="1;0;1" dur="8s" repeatCount="indefinite"/>
+</linearGradient></defs>
+<rect x="0" y="4" width="1000" height="4" rx="2" fill="url(#d)"/>
+</svg>
