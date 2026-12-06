@@ -4,6 +4,8 @@
 
 <a href="https://shree-portfolio-bvr9.vercel.app/"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=B07CC6&center=true&vCenter=true&width=640&height=40&lines=CS+Undergraduate+%40+SRM+IST+%C2%B7+Class+of+2028;Building+decision-support+tools+and+data+pipelines;FastAPI+%C2%B7+React+%C2%B7+Next.js+%C2%B7+scikit-learn;Open+to+SDE+%2F+Full-Stack+%2F+AI-ML+internships" alt="Typing intro"/></a>
 
+<p><b>Full-Stack Developer · FastAPI · React · Next.js · Python · Machine Learning</b><br/>B.Tech CSE @ SRM IST (2028) · open to SDE, Full-Stack and AI/ML internships for 2027</p>
+
 <p>I build decision-support tools, data pipelines and web products for real problems —<br/>from maritime freight planning to ocean-temperature modelling.</p>
 
 <a href="https://shree-portfolio-bvr9.vercel.app/"><img src="./assets/btn-portfolio.svg" height="48" alt="Portfolio"/></a>
@@ -55,6 +57,19 @@ I care about software that is **honest about what it does** — tested backends,
 <a href="https://shree-portfolio-bvr9.vercel.app/">portfolio</a>
 — more in <a href="https://github.com/shreeyasriram10?tab=repositories">repositories</a></sub></p>
 
+<details>
+<summary><sub>project details as text</sub></summary>
+
+- **LOHA DRISHTI** (team, Smart India Hackathon) — FastAPI, SQLAlchemy, scikit-learn, JWT, pytest. Ranks vessel class and discharge port for bulk cargo by cost and risk.
+- **OceanEmbed** (SIH 2026, MoES/INCOIS) — Python, xarray, dask, Next.js, TypeScript. Tested pipeline for Copernicus Marine and Argo ocean data.
+- **RenewAI** (research internship) — JavaScript. Microgrid simulator with PV/wind models and dynamic-programming battery dispatch.
+- **OffPay** — Node.js, Express. Offline payment prototype with promise tokens and rule-based trust checks.
+- **EcoGrid AI** — Node.js, Express, Chart.js. Renewable microgrid dashboard with battery scheduling.
+- **Bhoorakshak AI** — React, TypeScript, Leaflet, Recharts. Landslide early-warning dashboard prototype.
+
+**Skills:** Python, Java, C/C++, JavaScript, TypeScript, SQL · React, Next.js, Tailwind CSS · FastAPI, Node.js, Express, Flask, REST, JWT · scikit-learn, TensorFlow, Pandas, NumPy, xarray, OpenCV · SQLite, SQLAlchemy, MongoDB · Git, Vercel, Render, pytest
+</details>
+
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
 ### ✦ experience
@@ -71,8 +86,6 @@ I care about software that is **honest about what it does** — tested backends,
 
 ### ✦ toolkit
 
-<p align="center"><img src="./assets/stack-3d.svg" width="100%" alt="3D tech stack"/></p>
-
 <p align="center"><img src="./assets/skills.svg" width="100%" alt="Skills — languages: Python, Java, C/C++, JavaScript, TypeScript, SQL; frontend: React, Next.js, Tailwind CSS, HTML/CSS; backend: FastAPI, Node.js, Express, Flask, REST APIs, JWT; AI/data: scikit-learn, TensorFlow, Pandas, NumPy, xarray, OpenCV; data stores: SQLite, SQLAlchemy, MongoDB; tools: Git, GitHub, Vercel, Render, VS Code, pytest"/></p>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
@@ -81,10 +94,6 @@ I care about software that is **honest about what it does** — tested backends,
 
 <p align="center"><img src="./assets/numbers.svg" width="100%" alt="By the numbers: 6 internships; 2× Smart India Hackathon team lead; 7 hackathons; 60+ students mentored; 15 projects built; 16 certifications"/></p>
 
-<p align="center">
-  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=shreeyasriram10&theme=default" alt="GitHub stats"/>
-  <img height="160" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=shreeyasriram10&theme=default" alt="Repositories by language"/>
-</p>
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=shreeyasriram10&hide_border=true&background=FDF0F7&ring=CDB4DB&fire=FFAFCC&currStreakNum=3D2C5C&sideNums=3D2C5C&currStreakLabel=8E6CC7&sideLabels=7B6A93&dates=7B6A93&stroke=EADCF7" alt="Contribution streak"/>
 </p>
