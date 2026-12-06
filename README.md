@@ -36,91 +36,31 @@ I care about software that is **honest about what it does** — tested backends,
 
 ### ✦ selected work
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<p align="center">
+  <a href="https://github.com/shreeyasriram10/SIH-INTERNAL-HACKATHON"><img src="./assets/cards/loha-drishti.svg" width="49%" alt="LOHA DRISHTI"/></a>
+  <a href="https://github.com/shreeyasriram10/sih-ps-2"><img src="./assets/cards/oceanembed.svg" width="49%" alt="OceanEmbed"/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/shreeyasriram10/RESEARCH-INTERN-RENEU"><img src="./assets/cards/renewai.svg" width="49%" alt="RenewAI"/></a>
+  <a href="https://github.com/shreeyasriram10/offline-transaction"><img src="./assets/cards/offpay.svg" width="49%" alt="OffPay"/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/shreeyasriram10/ecogrid-ai"><img src="./assets/cards/ecogrid.svg" width="49%" alt="EcoGrid AI"/></a>
+  <a href="https://github.com/shreeyasriram10/boorakshak-ai"><img src="./assets/cards/bhoorakshak.svg" width="49%" alt="Bhoorakshak AI"/></a>
+</p>
 
-**[LOHA DRISHTI](https://github.com/shreeyasriram10/SIH-INTERNAL-HACKATHON)**<br/>
-<sub>Smart India Hackathon · Ministry of Steel / SAIL</sub>
-
-Team project. Cargo-chartering decision platform that ranks vessel class and discharge port for bulk parcels by cost and risk, with an explainable freight model, multi-voyage planning, role-based auth and a 284-test suite.
-
-<sub><img src="https://img.shields.io/badge/FastAPI-E0C3FC?style=flat-square&labelColor=E0C3FC&color=E0C3FC&logoColor=3D2C5C" alt="FastAPI"/> <img src="https://img.shields.io/badge/SQLAlchemy-BDE0FE?style=flat-square&labelColor=BDE0FE&color=BDE0FE&logoColor=3D2C5C" alt="SQLAlchemy"/> <img src="https://img.shields.io/badge/scikit--learn-A2D2FF?style=flat-square&labelColor=A2D2FF&color=A2D2FF&logoColor=3D2C5C" alt="scikit-learn"/> <img src="https://img.shields.io/badge/JWT-CAFFBF?style=flat-square&labelColor=CAFFBF&color=CAFFBF&logoColor=3D2C5C" alt="JWT"/> <img src="https://img.shields.io/badge/pytest-FFD6A5?style=flat-square&labelColor=FFD6A5&color=FFD6A5&logoColor=3D2C5C" alt="pytest"/></sub> &nbsp; <a href="https://loha-drishti-blue.vercel.app/"><sub>Live demo ↗</sub></a>
-
-</td>
-<td width="50%" valign="top">
-
-**[OceanEmbed](https://github.com/shreeyasriram10/sih-ps-2)**<br/>
-<sub>SIH 2026 · MoES / INCOIS problem statement</sub>
-
-Research project on estimating subsurface ocean temperature from satellite surface fields. Tested Python ingestion pipeline for Copernicus Marine and Argo data; Next.js dashboard prototype; modelling phases in progress.
-
-<sub><img src="https://img.shields.io/badge/Python-FFC8DD?style=flat-square&labelColor=FFC8DD&color=FFC8DD&logoColor=3D2C5C" alt="Python"/> <img src="https://img.shields.io/badge/xarray-FDFFB6?style=flat-square&labelColor=FDFFB6&color=FDFFB6&logoColor=3D2C5C" alt="xarray"/> <img src="https://img.shields.io/badge/dask-E0C3FC?style=flat-square&labelColor=E0C3FC&color=E0C3FC&logoColor=3D2C5C" alt="dask"/> <img src="https://img.shields.io/badge/Next.js-BDE0FE?style=flat-square&labelColor=BDE0FE&color=BDE0FE&logoColor=3D2C5C" alt="Next.js"/> <img src="https://img.shields.io/badge/TypeScript-A2D2FF?style=flat-square&labelColor=A2D2FF&color=A2D2FF&logoColor=3D2C5C" alt="TypeScript"/></sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[RenewAI](https://github.com/shreeyasriram10/RESEARCH-INTERN-RENEU)**<br/>
-<sub>Research internship · SRM IST</sub>
-
-Browser-based microgrid simulator: PV and wind physics models, dynamic-programming battery dispatch, forecast and market views, with an in-browser test suite.
-
-<sub><img src="https://img.shields.io/badge/JavaScript-CAFFBF?style=flat-square&labelColor=CAFFBF&color=CAFFBF&logoColor=3D2C5C" alt="JavaScript"/> <img src="https://img.shields.io/badge/Dynamic%20programming-FFD6A5?style=flat-square&labelColor=FFD6A5&color=FFD6A5&logoColor=3D2C5C" alt="Dynamic programming"/> <img src="https://img.shields.io/badge/MVC-FFC8DD?style=flat-square&labelColor=FFC8DD&color=FFC8DD&logoColor=3D2C5C" alt="MVC"/></sub> &nbsp; <a href="https://researchreneu.vercel.app/"><sub>Live demo ↗</sub></a>
-
-</td>
-<td width="50%" valign="top">
-
-**[OffPay](https://github.com/shreeyasriram10/offline-transaction)**<br/>
-<sub>Fintech · offline-first</sub>
-
-Offline payment prototype: promise tokens for payments made without connectivity, rule-based risk and trust checks, and simulated bank sync once back online.
-
-<sub><img src="https://img.shields.io/badge/Node.js-FDFFB6?style=flat-square&labelColor=FDFFB6&color=FDFFB6&logoColor=3D2C5C" alt="Node.js"/> <img src="https://img.shields.io/badge/Express-E0C3FC?style=flat-square&labelColor=E0C3FC&color=E0C3FC&logoColor=3D2C5C" alt="Express"/> <img src="https://img.shields.io/badge/JavaScript-BDE0FE?style=flat-square&labelColor=BDE0FE&color=BDE0FE&logoColor=3D2C5C" alt="JavaScript"/> <img src="https://img.shields.io/badge/Vercel-A2D2FF?style=flat-square&labelColor=A2D2FF&color=A2D2FF&logoColor=3D2C5C" alt="Vercel"/></sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[EcoGrid AI](https://github.com/shreeyasriram10/ecogrid-ai)**<br/>
-<sub>Clean energy · full stack</sub>
-
-Renewable microgrid dashboard with physics-based solar and wind estimates, battery scheduling and what-if scenarios, served by an Express REST API.
-
-<sub><img src="https://img.shields.io/badge/Node.js-CAFFBF?style=flat-square&labelColor=CAFFBF&color=CAFFBF&logoColor=3D2C5C" alt="Node.js"/> <img src="https://img.shields.io/badge/Express-FFD6A5?style=flat-square&labelColor=FFD6A5&color=FFD6A5&logoColor=3D2C5C" alt="Express"/> <img src="https://img.shields.io/badge/REST-FFC8DD?style=flat-square&labelColor=FFC8DD&color=FFC8DD&logoColor=3D2C5C" alt="REST"/> <img src="https://img.shields.io/badge/Chart.js-FDFFB6?style=flat-square&labelColor=FDFFB6&color=FDFFB6&logoColor=3D2C5C" alt="Chart.js"/></sub>
-
-</td>
-<td width="50%" valign="top">
-
-**[Bhoorakshak AI](https://github.com/shreeyasriram10/boorakshak-ai)**<br/>
-<sub>Disaster response · geospatial</sub>
-
-Landslide early-warning and disaster-response dashboard prototype: rule-based risk scoring, district risk zones on a Leaflet map, and analytics charts.
-
-<sub><img src="https://img.shields.io/badge/React%2019-E0C3FC?style=flat-square&labelColor=E0C3FC&color=E0C3FC&logoColor=3D2C5C" alt="React 19"/> <img src="https://img.shields.io/badge/TypeScript-BDE0FE?style=flat-square&labelColor=BDE0FE&color=BDE0FE&logoColor=3D2C5C" alt="TypeScript"/> <img src="https://img.shields.io/badge/Leaflet-A2D2FF?style=flat-square&labelColor=A2D2FF&color=A2D2FF&logoColor=3D2C5C" alt="Leaflet"/> <img src="https://img.shields.io/badge/Recharts-CAFFBF?style=flat-square&labelColor=CAFFBF&color=CAFFBF&logoColor=3D2C5C" alt="Recharts"/></sub> &nbsp; <a href="https://boorakshak-ai-cgcf.vercel.app/"><sub>Live demo ↗</sub></a>
-
-</td>
-</tr>
-</table>
-
-<sub>More in <a href="https://github.com/shreeyasriram10?tab=repositories">repositories</a> — including an NFC campus-ID prototype, Three.js heritage reconstructions, security labs and open-source contributions.</sub>
-
-<br/>
+<p align="center"><sub>live demos ·
+<a href="https://loha-drishti-blue.vercel.app/">LOHA DRISHTI</a> ·
+<a href="https://researchreneu.vercel.app/">RenewAI</a> ·
+<a href="https://boorakshak-ai-cgcf.vercel.app/">Bhoorakshak AI</a> ·
+<a href="https://shree-portfolio-bvr9.vercel.app/">portfolio</a>
+— more in <a href="https://github.com/shreeyasriram10?tab=repositories">repositories</a></sub></p>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
 ### ✦ experience
 
-| Role | Organisation | Period |
-|:--|:--|:--|
-| Research Intern | SRM Institute of Science and Technology | Apr 2026 – present |
-| Full Stack Developer Intern | CodeShip Private Limited | Jul 2026 – Aug 2026 |
-| Web Development Intern | Dezprox LLP | Nov 2025 – Apr 2026 |
-| Artificial Intelligence Intern | TMIS | Jun 2025 – Jul 2025 |
-| Full Stack Development Intern | Decodelabs | Jun 2025 – Jul 2025 |
-| AI/ML Intern | InternPe | Jan 2025 – Feb 2025 |
+<p align="center"><img src="./assets/experience.svg" width="100%" alt="Experience: Research Intern at SRM IST (Apr 2026 – now); Full Stack Developer Intern at CodeShip Private Limited (Jul – Aug 2026); Web Development Intern at Dezprox LLP (Nov 2025 – Apr 2026); AI Intern at TMIS (Jun – Jul 2025); Full Stack Development Intern at Decodelabs (Jun – Jul 2025); AI/ML Intern at InternPe (Jan – Feb 2025)"/></p>
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 

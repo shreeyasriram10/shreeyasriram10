@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 462" width="840" height="462" role="img" aria-label="Experience timeline: Research Intern at SRM Institute of Science and Technology, Apr 2026 – now; Full Stack Developer Intern at CodeShip Private Limited, Jul – Aug 2026; Web Development Intern at Dezprox LLP, Nov 2025 – Apr 2026; Artificial Intelligence Intern at TMIS, Jun – Jul 2025; Full Stack Development Intern at Decodelabs, Jun – Jul 2025; AI/ML Intern at InternPe, Jan – Feb 2025">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FDF0F7"/><stop offset="1" stop-color="#EEF5FF"/></linearGradient>
+<linearGradient id="ln" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E0C3FC"/><stop offset=".5" stop-color="#BDE0FE"/><stop offset="1" stop-color="#FDFFB6"/></linearGradient>
+<style>.row{animation:in .9s ease-out both}@keyframes in{from{opacity:0;transform:translateX(14px)}}
+.pulse{animation:p 2s ease-out infinite;transform-box:fill-box;transform-origin:center}@keyframes p{from{opacity:.9;transform:scale(1)}to{opacity:0;transform:scale(2.2)}}
+@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style></defs>
+<rect width="840" height="462" rx="28" fill="url(#bg)"/>
+<text x="40" y="44" font-family="Georgia, 'Times New Roman', serif" font-size="24" font-style="italic" fill="#3D2C5C">where i've worked</text>
+<rect x="68" y="80" width="4" height="310" rx="2" fill="url(#ln)"/>
+<g class="row" style="animation-delay:0.00s">
+<circle cx="70" cy="80" r="11" fill="#E0C3FC" stroke="#ffffff" stroke-width="3"/>
+<circle class="pulse" cx="70" cy="80" r="11" fill="none" stroke="#E0C3FC" stroke-width="3"/>
+<rect x="100" y="56" width="700" height="48" rx="14" fill="#ffffff" fill-opacity="0.75" stroke="#E0C3FC" stroke-width="1.5"/>
+<text x="122" y="77" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#3D2C5C">Research Intern</text>
+<text x="122" y="95" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="12.5" fill="#7B6A93">SRM Institute of Science and Technology</text>
+<rect x="656" y="68" width="124" height="24" rx="12" fill="#E0C3FC"/>
+<text x="718" y="84" text-anchor="middle" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#3D2C5C">Apr 2026 – now</text>
+</g><g class="row" style="animation-delay:0.25s">
+<circle cx="70" cy="142" r="11" fill="#FFC8DD" stroke="#ffffff" stroke-width="3"/>
+
+<rect x="100" y="118" width="700" height="48" rx="14" fill="#ffffff" fill-opacity="0.75" stroke="#FFC8DD" stroke-width="1.5"/>
+<text x="122" y="139" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#3D2C5C">Full Stack Developer Intern</text>
+<text x="122" y="157" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="12.5" fill="#7B6A93">CodeShip Private Limited</text>
+<rect x="656" y="130" width="124" height="24" rx="12" fill="#FFC8DD"/>
+<text x="718" y="146" text-anchor="middle" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#3D2C5C">Jul – Aug 2026</text>
+</g><g class="row" style="animation-delay:0.50s">
+<circle cx="70" cy="204" r="11" fill="#BDE0FE" stroke="#ffffff" stroke-width="3"/>
+
+<rect x="100" y="180" width="700" height="48" rx="14" fill="#ffffff" fill-opacity="0.75" stroke="#BDE0FE" stroke-width="1.5"/>
+<text x="122" y="201" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#3D2C5C">Web Development Intern</text>
+<text x="122" y="219" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="12.5" fill="#7B6A93">Dezprox LLP</text>
+<rect x="619" y="192" width="161" height="24" rx="12" fill="#BDE0FE"/>
+<text x="700" y="208" text-anchor="middle" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#3D2C5C">Nov 2025 – Apr 2026</text>
+</g><g class="row" style="animation-delay:0.75s">
+<circle cx="70" cy="266" r="11" fill="#CAFFBF" stroke="#ffffff" stroke-width="3"/>
+
+<rect x="100" y="242" width="700" height="48" rx="14" fill="#ffffff" fill-opacity="0.75" stroke="#CAFFBF" stroke-width="1.5"/>
+<text x="122" y="263" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#3D2C5C">Artificial Intelligence Intern</text>
+<text x="122" y="281" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="12.5" fill="#7B6A93">TMIS</text>
+<rect x="656" y="254" width="124" height="24" rx="12" fill="#CAFFBF"/>
+<text x="718" y="270" text-anchor="middle" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#3D2C5C">Jun – Jul 2025</text>
+</g><g class="row" style="animation-delay:1.00s">
+<circle cx="70" cy="328" r="11" fill="#FFD6A5" stroke="#ffffff" stroke-width="3"/>
+
+<rect x="100" y="304" width="700" height="48" rx="14" fill="#ffffff" fill-opacity="0.75" stroke="#FFD6A5" stroke-width="1.5"/>
+<text x="122" y="325" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#3D2C5C">Full Stack Development Intern</text>
+<text x="122" y="343" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="12.5" fill="#7B6A93">Decodelabs</text>
+<rect x="656" y="316" width="124" height="24" rx="12" fill="#FFD6A5"/>
+<text x="718" y="332" text-anchor="middle" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#3D2C5C">Jun – Jul 2025</text>
+</g><g class="row" style="animation-delay:1.25s">
+<circle cx="70" cy="390" r="11" fill="#FDFFB6" stroke="#ffffff" stroke-width="3"/>
+
+<rect x="100" y="366" width="700" height="48" rx="14" fill="#ffffff" fill-opacity="0.75" stroke="#FDFFB6" stroke-width="1.5"/>
+<text x="122" y="387" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#3D2C5C">AI/ML Intern</text>
+<text x="122" y="405" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="12.5" fill="#7B6A93">InternPe</text>
+<rect x="656" y="378" width="124" height="24" rx="12" fill="#FDFFB6"/>
+<text x="718" y="394" text-anchor="middle" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="12" font-weight="600" fill="#3D2C5C">Jan – Feb 2025</text>
+</g>
+</svg>
