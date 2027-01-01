@@ -72,6 +72,21 @@ I care about software that is **honest about what it does** — tested backends,
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
+### ✦ open source
+
+Selected contributor, **Elite Coders Winter of Code 2027** (contribution period 16 January – 15 March 2027).
+
+Recent merged pull requests:
+
+- **REGRAVA** — [safer checks for unsafe Python loads](https://github.com/Myparadox-creator/REGRAVA/pull/20) and [router prefix support](https://github.com/Myparadox-creator/REGRAVA/pull/21)
+- **RiskLayer** — [each risk node as its own service](https://github.com/Akshith985/risklayer/pull/10) and [CI for tests and frontend checks](https://github.com/Akshith985/risklayer/pull/8)
+- **conservation-law-discovery** — [3D orbits in the simulator](https://github.com/abhinav343/conservation-law-discovery/pull/16)
+- **sentinel-lint** — [a rule for insecure temporary files (CWE-377)](https://github.com/draarivpatel-ui/sentinel-lint/pull/98)
+
+[All merged pull requests](https://github.com/search?q=author%3Ashreeyasriram10+is%3Apr+is%3Amerged&type=pullrequests)
+
+<img src="./assets/divider.svg" width="100%" alt=""/>
+
 ### ✦ experience
 
 <p align="center"><img src="./assets/experience.svg" width="100%" alt="Experience: Research Intern at SRM IST (Apr 2026 – now); Full Stack Developer Intern at CodeShip Private Limited (Jul – Aug 2026); Web Development Intern at Dezprox LLP (Nov 2025 – Apr 2026); AI Intern at TMIS (Jun – Jul 2025); Full Stack Development Intern at Decodelabs (Jun – Jul 2025); AI/ML Intern at InternPe (Jan – Feb 2025)"/></p>
